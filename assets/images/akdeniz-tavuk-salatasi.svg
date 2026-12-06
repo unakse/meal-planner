@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#457b9d"/><stop offset="1" stop-color="#90e0ef"/></linearGradient><filter id="shadow"><feDropShadow dx="0" dy="22" stdDeviation="22" flood-opacity=".20"/></filter></defs>
+<title id="title">Akdeniz Tavuk Salatası</title><desc id="desc">Akdeniz Tavuk Salatası için renkli yemek illüstrasyonu</desc>
+<rect width="1200" height="800" rx="48" fill="url(#bg)"/><circle cx="1010" cy="125" r="220" fill="#fff" opacity=".10"/><circle cx="150" cy="710" r="260" fill="#fff" opacity=".08"/>
+<g filter="url(#shadow)"><ellipse cx="600" cy="440" rx="330" ry="245" fill="#fff"/><ellipse cx="600" cy="440" rx="270" ry="190" fill="hsl(100 75% 92%)"/></g>
+<text x="600" y="500" font-size="190" text-anchor="middle" font-family="Apple Color Emoji,Segoe UI Emoji,Noto Color Emoji">🥣</text>
+<rect x="68" y="62" width="270" height="64" rx="32" fill="#101828" opacity=".78"/><text x="203" y="104" fill="#fff" text-anchor="middle" font-size="28" font-weight="700" font-family="Arial,sans-serif">20 DAKİKADA HAZIR</text>
+<text x="600" y="735" fill="#fff" text-anchor="middle" font-size="49" font-weight="800" font-family="Arial,sans-serif">Akdeniz Tavuk Salatası</text></svg>
