@@ -1,54 +1,44 @@
-# Meal Planner 2.0 — Doğrulama Raporu
+# Meal Planner 2.1 — Doğrulama Raporu
 
-Doğrulama tarihi: 6 Aralık 2026
+## Kapsam
 
-## Otomatik kontroller
+Bu rapor; tarif verisi, görsel eşleşmesi, porsiyon miktarları, kişi başı besin değerleri, haftalık alışveriş birleştirmesi, JavaScript sözdizimi ve GitHub Pages dağıtım dosyalarını kapsar.
+
+## Sonuçlar
 
 | Kontrol | Sonuç |
-|---|---|
-| `app.js` JavaScript sözdizimi | Başarılı |
-| `data/meals.js` JavaScript sözdizimi | Başarılı |
-| PWA `manifest.json` JSON doğrulaması | Başarılı |
-| Toplam tarif sayısı | 216/216 |
-| Yeni Türk mutfağı tarifi | 104/104 |
-| Benzersiz tarif kimliği | 216/216 |
-| Benzersiz tarif adı | 216/216 |
-| Eksik tarif görseli | 0 |
-| En yüksek aktif hazırlama süresi | 45 dakika |
-| Tarif kategorisi | 16 |
-| Optimize gerçekçi fotoğraf varlığı | 30 WebP |
-| WebP dosya bütünlüğü | 30/30 başarılı |
-| HTML içindeki yerel dosya bağlantıları | Eksiksiz |
-| Yerel HTTP sunucusunda ana dosyalar | 10/10 HTTP 200 |
-| GitHub Pages iş akışı | Mevcut |
-| PWA önbellek sürümü | `meal-planner-v2.0.0` |
+|---|---:|
+| Toplam tarif | 216 |
+| Benzersiz tarif adı / kimliği | 216 / 216 |
+| Kategori | 13 |
+| Yerel tarif fotoğrafı | 216 |
+| Benzersiz fotoğraf SHA-256 özeti | 216 |
+| Fotoğraf biçimi / boyutu | WebP / 800 × 520 |
+| Eksik fotoğraf yolu | 0 |
+| Temel porsiyon | Tüm tariflerde 4 kişi |
+| Besin değeri kapsamı | Ana yemek + önerilen yan lezzet, kişi başı |
+| Kalori aralığı | 233–1002 kcal / kişi |
+| Protein aralığı | 8,2–62,6 g / kişi |
+| Ana et/tavuk/balık miktarı doğrulaması | Protein içeren tariflerde toplam 350 g altı yok; çoğu 600–750 g |
+| JavaScript sözdizimi | Geçerli (`app.js`, `data/meals.js`, `sw.js`) |
+| Yerel HTTP testi | `index.html`, tarif verisi ve son fotoğraf için HTTP 200 |
+| Alışveriş toplamı testi | Aynı kimlikteki malzemeler birleştirildi; 7 tavuk tarifinde 4.550 g tavuk doğru toplandı |
+| Sıfır miktarlı kalem | Listeye eklenmiyor |
 
-## Kontrol edilen kullanıcı akışları
+## Alışveriş listesi mantığı
 
-Kod ve durum akışı üzerinden doğrulananlar:
+- Sadece haftalık planda seçilmiş tarifler hesaba katılır.
+- Yan lezzetler varsayılan olarak dahil edilir; kullanıcı kapatabilir.
+- Gramlar 1.000 g üzerinde kilograma, mililitreler 1.000 ml üzerinde litreye çevrilir.
+- Yumurta, limon ve sarımsak adet/diş olarak korunur.
+- Zeytinyağı yemek kaşığından mililitreye dönüştürülür.
+- Aynı görünen fakat farklı ürün olan malzemeler (ör. nohut, kuru fasulye, barbunya; pirinç, bulgur, şehriye) ayrı kimliklerle tutulur.
+- Yoğurt, makarna, et, peynir ve benzeri ürünlerde paket satın alma önerisi gösterilir.
 
-- Kategori, süre, sıralama ve metin araması
-- Türk Mutfağı, 30 Dakikada ve Hafif Sofralar koleksiyonları
-- Tarif detay penceresi
-- Favoriye ekleme ve çıkarma
-- Haftalık plana gün bazında tarif ekleme
-- Kategori çeşitliliği olan otomatik haftalık plan
-- Planlanan tariflerden alışveriş listesi üretme
-- Alışveriş işaretlerini ve kullanıcı tercihlerini `localStorage` içinde saklama
-- Koyu tema
-- Mobil yan menü ve mobil alt gezinme
-- Eksik görsel durumunda yerel fotoğraf yedeği
-- PWA kurulumu ve çevrimdışı önbellek kaydı
+## Besin değeri yöntemi
 
-## Görsel ve responsive iyileştirmeler
+Tariflerdeki yapılandırılmış malzeme gramajları; standart 100 g gıda bileşimi katsayılarıyla hesaplanır. Ana yemek ve önerilen yan lezzet toplamı dörde bölünerek kişi başı kalori, protein, karbonhidrat, yağ ve lif verilir. Bunlar yaklaşık planlama değerleridir; marka, yağ oranı, pişirme kaybı ve gerçek porsiyonlamaya göre değişebilir.
 
-- Tarif kartı başlıkları iki satırda güvenli biçimde sınırlandırılır.
-- Açıklamalar kart yüksekliğini bozmayacak şekilde satır sınırlaması kullanır.
-- Kart aksiyonları eşit kolonlara oturur ve uzun Türkçe metinler taşmadan sarılır.
-- Mobilde kart düzeni yatay forma dönüşür; butonlar tam genişlikte hizalanır.
-- Sayfa başlığı aksiyonları dar ekranlarda iki eşit kolona geçer.
-- Kategori filtreleri yatay kaydırılır; uzun kategori adları sayfa genişliğini bozmaz.
+## Görsel yöntemi
 
-## Ortam sınırı
-
-Bu Linux ortamında Chrome/Edge tabanlı tam tarayıcı otomasyonu bulunmadığı için gerçek iPhone, Android, Windows Edge ve macOS Safari üzerinde piksel düzeyinde kabul testi gerçekleştirilmedi. Paket; sözdizimi, veri bütünlüğü, varlık bütünlüğü, HTTP sunumu ve statik responsive yerleşim açısından doğrulandı. GitHub Pages yayını sonrasında hedef cihazlarda kısa bir görsel kabul kontrolü önerilir.
+Her tarif için ayrı bir yapay zekâ destekli yemek fotoğrafı üretildi ve yerel WebP dosyasına dönüştürüldü. Fotoğraflar tarif sırasına göre birebir adlandırıldı; aynı dosyanın farklı tariflerde tekrar kullanılması engellendi. Görsellerde ana yemeğin yanında önerilen cacık, salata, ayran, pilav veya yoğurtlu eşlikçi de ayrı servis olarak gösterilir.
