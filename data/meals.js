@@ -28,7 +28,7 @@ window.MEALS = [
       "Makarnayı ve biraz haşlama suyunu tavaya ekleyip 2–3 dakika çevirin.",
       "Baharatını ayarlayıp sıcak servis edin."
     ],
-    "image": "assets/images/spagetti-bolonez.svg"
+    "image": "assets/photos/manti.webp"
   },
   {
     "id": 2,
@@ -59,7 +59,7 @@ window.MEALS = [
       "Makarnayı ve biraz haşlama suyunu tavaya ekleyip 2–3 dakika çevirin.",
       "Baharatını ayarlayıp sıcak servis edin."
     ],
-    "image": "assets/images/penne-arrabbiata.svg"
+    "image": "assets/photos/manti.webp"
   },
   {
     "id": 3,
@@ -90,7 +90,7 @@ window.MEALS = [
       "Makarnayı ve biraz haşlama suyunu tavaya ekleyip 2–3 dakika çevirin.",
       "Baharatını ayarlayıp sıcak servis edin."
     ],
-    "image": "assets/images/kremali-mantarli-fettuccine.svg"
+    "image": "assets/photos/pasta.webp"
   },
   {
     "id": 4,
@@ -121,7 +121,7 @@ window.MEALS = [
       "Makarnayı ve biraz haşlama suyunu tavaya ekleyip 2–3 dakika çevirin.",
       "Baharatını ayarlayıp sıcak servis edin."
     ],
-    "image": "assets/images/pestolu-fusilli.svg"
+    "image": "assets/photos/pasta.webp"
   },
   {
     "id": 5,
@@ -152,7 +152,7 @@ window.MEALS = [
       "Makarnayı ve biraz haşlama suyunu tavaya ekleyip 2–3 dakika çevirin.",
       "Baharatını ayarlayıp sıcak servis edin."
     ],
-    "image": "assets/images/tavuklu-pesto-penne.svg"
+    "image": "assets/photos/pasta.webp"
   },
   {
     "id": 6,
@@ -183,7 +183,7 @@ window.MEALS = [
       "Makarnayı ve biraz haşlama suyunu tavaya ekleyip 2–3 dakika çevirin.",
       "Baharatını ayarlayıp sıcak servis edin."
     ],
-    "image": "assets/images/domatesli-feslegenli-spagetti.svg"
+    "image": "assets/photos/pasta.webp"
   },
   {
     "id": 7,
@@ -214,7 +214,7 @@ window.MEALS = [
       "Makarnayı ve biraz haşlama suyunu tavaya ekleyip 2–3 dakika çevirin.",
       "Baharatını ayarlayıp sıcak servis edin."
     ],
-    "image": "assets/images/ton-balikli-makarna.svg"
+    "image": "assets/photos/manti.webp"
   },
   {
     "id": 8,
@@ -245,7 +245,7 @@ window.MEALS = [
       "Makarnayı ve biraz haşlama suyunu tavaya ekleyip 2–3 dakika çevirin.",
       "Baharatını ayarlayıp sıcak servis edin."
     ],
-    "image": "assets/images/mac-cheese.svg"
+    "image": "assets/photos/manti.webp"
   },
   {
     "id": 9,
@@ -276,7 +276,7 @@ window.MEALS = [
       "Makarnayı ve biraz haşlama suyunu tavaya ekleyip 2–3 dakika çevirin.",
       "Baharatını ayarlayıp sıcak servis edin."
     ],
-    "image": "assets/images/sosisli-rigatoni.svg"
+    "image": "assets/photos/pasta.webp"
   },
   {
     "id": 10,
@@ -307,7 +307,7 @@ window.MEALS = [
       "Makarnayı ve biraz haşlama suyunu tavaya ekleyip 2–3 dakika çevirin.",
       "Baharatını ayarlayıp sıcak servis edin."
     ],
-    "image": "assets/images/limonlu-parmesanli-linguine.svg"
+    "image": "assets/photos/manti.webp"
   },
   {
     "id": 11,
@@ -338,7 +338,7 @@ window.MEALS = [
       "Makarnayı ve biraz haşlama suyunu tavaya ekleyip 2–3 dakika çevirin.",
       "Baharatını ayarlayıp sıcak servis edin."
     ],
-    "image": "assets/images/karidesli-sarimsakli-spagetti.svg"
+    "image": "assets/photos/manti.webp"
   },
   {
     "id": 12,
@@ -369,7 +369,7 @@ window.MEALS = [
       "Makarnayı ve biraz haşlama suyunu tavaya ekleyip 2–3 dakika çevirin.",
       "Baharatını ayarlayıp sıcak servis edin."
     ],
-    "image": "assets/images/patlicanli-akdeniz-makarnasi.svg"
+    "image": "assets/photos/manti.webp"
   },
   {
     "id": 13,
@@ -400,7 +400,7 @@ window.MEALS = [
       "Makarnayı ve biraz haşlama suyunu tavaya ekleyip 2–3 dakika çevirin.",
       "Baharatını ayarlayıp sıcak servis edin."
     ],
-    "image": "assets/images/kofteli-makarna.svg"
+    "image": "assets/photos/pasta.webp"
   },
   {
     "id": 14,
@@ -431,7 +431,7 @@ window.MEALS = [
       "Makarnayı ve biraz haşlama suyunu tavaya ekleyip 2–3 dakika çevirin.",
       "Baharatını ayarlayıp sıcak servis edin."
     ],
-    "image": "assets/images/brokolili-kasarli-makarna.svg"
+    "image": "assets/photos/manti.webp"
   },
   {
     "id": 15,
@@ -462,7 +462,7 @@ window.MEALS = [
       "Makarnayı ve biraz haşlama suyunu tavaya ekleyip 2–3 dakika çevirin.",
       "Baharatını ayarlayıp sıcak servis edin."
     ],
-    "image": "assets/images/tek-tencere-tavuklu-makarna.svg"
+    "image": "assets/photos/pasta.webp"
   },
   {
     "id": 16,
@@ -493,7 +493,7 @@ window.MEALS = [
       "Makarnayı ve biraz haşlama suyunu tavaya ekleyip 2–3 dakika çevirin.",
       "Baharatını ayarlayıp sıcak servis edin."
     ],
-    "image": "assets/images/sebzeli-arpa-sehriye.svg"
+    "image": "assets/photos/pasta.webp"
   },
   {
     "id": 17,
@@ -524,7 +524,7 @@ window.MEALS = [
       "Makarnayı ve biraz haşlama suyunu tavaya ekleyip 2–3 dakika çevirin.",
       "Baharatını ayarlayıp sıcak servis edin."
     ],
-    "image": "assets/images/yogurtlu-naneli-makarna.svg"
+    "image": "assets/photos/manti.webp"
   },
   {
     "id": 18,
@@ -555,7 +555,7 @@ window.MEALS = [
       "Makarnayı ve biraz haşlama suyunu tavaya ekleyip 2–3 dakika çevirin.",
       "Baharatını ayarlayıp sıcak servis edin."
     ],
-    "image": "assets/images/ispanakli-ricottali-ravioli.svg"
+    "image": "assets/photos/pasta.webp"
   },
   {
     "id": 19,
@@ -586,7 +586,7 @@ window.MEALS = [
       "Makarnayı ve biraz haşlama suyunu tavaya ekleyip 2–3 dakika çevirin.",
       "Baharatını ayarlayıp sıcak servis edin."
     ],
-    "image": "assets/images/kabakli-kremali-tagliatelle.svg"
+    "image": "assets/photos/manti.webp"
   },
   {
     "id": 20,
@@ -617,7 +617,7 @@ window.MEALS = [
       "Makarnayı ve biraz haşlama suyunu tavaya ekleyip 2–3 dakika çevirin.",
       "Baharatını ayarlayıp sıcak servis edin."
     ],
-    "image": "assets/images/acili-tavuklu-noodle.svg"
+    "image": "assets/photos/pasta.webp"
   },
   {
     "id": 21,
@@ -648,7 +648,7 @@ window.MEALS = [
       "Yeşillikleri, ana malzemeyi ve sosu kat kat yerleştirin.",
       "Yanına hızlı bir salata ekleyerek servis edin."
     ],
-    "image": "assets/images/klasik-ev-burgeri.svg"
+    "image": "assets/photos/kebab.webp"
   },
   {
     "id": 22,
@@ -679,7 +679,7 @@ window.MEALS = [
       "Yeşillikleri, ana malzemeyi ve sosu kat kat yerleştirin.",
       "Yanına hızlı bir salata ekleyerek servis edin."
     ],
-    "image": "assets/images/cheeseburger.svg"
+    "image": "assets/photos/burger.webp"
   },
   {
     "id": 23,
@@ -710,7 +710,7 @@ window.MEALS = [
       "Yeşillikleri, ana malzemeyi ve sosu kat kat yerleştirin.",
       "Yanına hızlı bir salata ekleyerek servis edin."
     ],
-    "image": "assets/images/tavuk-burger.svg"
+    "image": "assets/photos/burger.webp"
   },
   {
     "id": 24,
@@ -741,7 +741,7 @@ window.MEALS = [
       "Yeşillikleri, ana malzemeyi ve sosu kat kat yerleştirin.",
       "Yanına hızlı bir salata ekleyerek servis edin."
     ],
-    "image": "assets/images/citir-balik-burger.svg"
+    "image": "assets/photos/kebab.webp"
   },
   {
     "id": 25,
@@ -772,7 +772,7 @@ window.MEALS = [
       "Yeşillikleri, ana malzemeyi ve sosu kat kat yerleştirin.",
       "Yanına hızlı bir salata ekleyerek servis edin."
     ],
-    "image": "assets/images/mantarli-vejetaryen-burger.svg"
+    "image": "assets/photos/burger.webp"
   },
   {
     "id": 26,
@@ -803,7 +803,7 @@ window.MEALS = [
       "Yeşillikleri, ana malzemeyi ve sosu kat kat yerleştirin.",
       "Yanına hızlı bir salata ekleyerek servis edin."
     ],
-    "image": "assets/images/nohut-kofteli-burger.svg"
+    "image": "assets/photos/kebab.webp"
   },
   {
     "id": 27,
@@ -834,7 +834,7 @@ window.MEALS = [
       "Yeşillikleri, ana malzemeyi ve sosu kat kat yerleştirin.",
       "Yanına hızlı bir salata ekleyerek servis edin."
     ],
-    "image": "assets/images/bbq-tavuk-durum.svg"
+    "image": "assets/photos/kebab.webp"
   },
   {
     "id": 28,
@@ -865,7 +865,7 @@ window.MEALS = [
       "Yeşillikleri, ana malzemeyi ve sosu kat kat yerleştirin.",
       "Yanına hızlı bir salata ekleyerek servis edin."
     ],
-    "image": "assets/images/etli-meksika-durum.svg"
+    "image": "assets/photos/kebab.webp"
   },
   {
     "id": 29,
@@ -896,7 +896,7 @@ window.MEALS = [
       "Yeşillikleri, ana malzemeyi ve sosu kat kat yerleştirin.",
       "Yanına hızlı bir salata ekleyerek servis edin."
     ],
-    "image": "assets/images/falafel-durum.svg"
+    "image": "assets/photos/kebab.webp"
   },
   {
     "id": 30,
@@ -927,7 +927,7 @@ window.MEALS = [
       "Yeşillikleri, ana malzemeyi ve sosu kat kat yerleştirin.",
       "Yanına hızlı bir salata ekleyerek servis edin."
     ],
-    "image": "assets/images/ton-balikli-wrap.svg"
+    "image": "assets/photos/kebab.webp"
   },
   {
     "id": 31,
@@ -958,7 +958,7 @@ window.MEALS = [
       "Yeşillikleri, ana malzemeyi ve sosu kat kat yerleştirin.",
       "Yanına hızlı bir salata ekleyerek servis edin."
     ],
-    "image": "assets/images/sezar-tavuklu-wrap.svg"
+    "image": "assets/photos/kebab.webp"
   },
   {
     "id": 32,
@@ -989,7 +989,7 @@ window.MEALS = [
       "Yeşillikleri, ana malzemeyi ve sosu kat kat yerleştirin.",
       "Yanına hızlı bir salata ekleyerek servis edin."
     ],
-    "image": "assets/images/hellimli-sebze-durum.svg"
+    "image": "assets/photos/kebab.webp"
   },
   {
     "id": 33,
@@ -1020,7 +1020,7 @@ window.MEALS = [
       "Yeşillikleri, ana malzemeyi ve sosu kat kat yerleştirin.",
       "Yanına hızlı bir salata ekleyerek servis edin."
     ],
-    "image": "assets/images/kofteli-lavas-durum.svg"
+    "image": "assets/photos/kebab.webp"
   },
   {
     "id": 34,
@@ -1051,7 +1051,7 @@ window.MEALS = [
       "Yeşillikleri, ana malzemeyi ve sosu kat kat yerleştirin.",
       "Yanına hızlı bir salata ekleyerek servis edin."
     ],
-    "image": "assets/images/kahvaltilik-yumurtali-wrap.svg"
+    "image": "assets/photos/kebab.webp"
   },
   {
     "id": 35,
@@ -1082,7 +1082,7 @@ window.MEALS = [
       "Kenarlar kızarana, peynir eriyene kadar 10–15 dakika pişirin.",
       "Dilimleyip sıcak servis edin."
     ],
-    "image": "assets/images/pratik-margherita-pizza.svg"
+    "image": "assets/photos/pide.webp"
   },
   {
     "id": 36,
@@ -1113,7 +1113,7 @@ window.MEALS = [
       "Kenarlar kızarana, peynir eriyene kadar 10–15 dakika pişirin.",
       "Dilimleyip sıcak servis edin."
     ],
-    "image": "assets/images/sucuklu-pizza.svg"
+    "image": "assets/photos/pide.webp"
   },
   {
     "id": 37,
@@ -1144,7 +1144,7 @@ window.MEALS = [
       "Kenarlar kızarana, peynir eriyene kadar 10–15 dakika pişirin.",
       "Dilimleyip sıcak servis edin."
     ],
-    "image": "assets/images/mantarli-pizza.svg"
+    "image": "assets/photos/pide.webp"
   },
   {
     "id": 38,
@@ -1175,7 +1175,7 @@ window.MEALS = [
       "Kenarlar kızarana, peynir eriyene kadar 10–15 dakika pişirin.",
       "Dilimleyip sıcak servis edin."
     ],
-    "image": "assets/images/tavuklu-bbq-pizza.svg"
+    "image": "assets/photos/pide.webp"
   },
   {
     "id": 39,
@@ -1206,7 +1206,7 @@ window.MEALS = [
       "Kenarlar kızarana, peynir eriyene kadar 10–15 dakika pişirin.",
       "Dilimleyip sıcak servis edin."
     ],
-    "image": "assets/images/ton-balikli-pizza.svg"
+    "image": "assets/photos/hero-pide.webp"
   },
   {
     "id": 40,
@@ -1237,7 +1237,7 @@ window.MEALS = [
       "Kenarlar kızarana, peynir eriyene kadar 10–15 dakika pişirin.",
       "Dilimleyip sıcak servis edin."
     ],
-    "image": "assets/images/dort-peynirli-pizza.svg"
+    "image": "assets/photos/hero-pide.webp"
   },
   {
     "id": 41,
@@ -1268,7 +1268,7 @@ window.MEALS = [
       "Kenarlar kızarana, peynir eriyene kadar 10–15 dakika pişirin.",
       "Dilimleyip sıcak servis edin."
     ],
-    "image": "assets/images/sebzeli-tortilla-pizza.svg"
+    "image": "assets/photos/pide.webp"
   },
   {
     "id": 42,
@@ -1299,7 +1299,7 @@ window.MEALS = [
       "Kenarlar kızarana, peynir eriyene kadar 10–15 dakika pişirin.",
       "Dilimleyip sıcak servis edin."
     ],
-    "image": "assets/images/pestolu-mini-pizza.svg"
+    "image": "assets/photos/pide.webp"
   },
   {
     "id": 43,
@@ -1330,7 +1330,7 @@ window.MEALS = [
       "Kenarlar kızarana, peynir eriyene kadar 10–15 dakika pişirin.",
       "Dilimleyip sıcak servis edin."
     ],
-    "image": "assets/images/kasarli-domatesli-pide.svg"
+    "image": "assets/photos/pide.webp"
   },
   {
     "id": 44,
@@ -1361,7 +1361,7 @@ window.MEALS = [
       "Kenarlar kızarana, peynir eriyene kadar 10–15 dakika pişirin.",
       "Dilimleyip sıcak servis edin."
     ],
-    "image": "assets/images/kiymali-pratik-pide.svg"
+    "image": "assets/photos/pide.webp"
   },
   {
     "id": 45,
@@ -1392,7 +1392,7 @@ window.MEALS = [
       "Kenarlar kızarana, peynir eriyene kadar 10–15 dakika pişirin.",
       "Dilimleyip sıcak servis edin."
     ],
-    "image": "assets/images/lavas-lahmacun.svg"
+    "image": "assets/photos/pide.webp"
   },
   {
     "id": 46,
@@ -1423,7 +1423,7 @@ window.MEALS = [
       "Kenarlar kızarana, peynir eriyene kadar 10–15 dakika pişirin.",
       "Dilimleyip sıcak servis edin."
     ],
-    "image": "assets/images/akdeniz-sebzeli-pizza.svg"
+    "image": "assets/photos/hero-pide.webp"
   },
   {
     "id": 47,
@@ -1454,7 +1454,7 @@ window.MEALS = [
       "Sebzeleri ekleyip orta ateşte yumuşayana kadar pişirin.",
       "Baharatını ayarlayıp yanında yoğurt veya salatayla servis edin."
     ],
-    "image": "assets/images/izgara-kofte.svg"
+    "image": "assets/photos/kebab.webp"
   },
   {
     "id": 48,
@@ -1485,7 +1485,7 @@ window.MEALS = [
       "Sebzeleri ekleyip orta ateşte yumuşayana kadar pişirin.",
       "Baharatını ayarlayıp yanında yoğurt veya salatayla servis edin."
     ],
-    "image": "assets/images/firinda-sebzeli-kofte.svg"
+    "image": "assets/photos/home-kofte.webp"
   },
   {
     "id": 49,
@@ -1516,7 +1516,7 @@ window.MEALS = [
       "Sebzeleri ekleyip orta ateşte yumuşayana kadar pişirin.",
       "Baharatını ayarlayıp yanında yoğurt veya salatayla servis edin."
     ],
-    "image": "assets/images/i-zmir-kofte.svg"
+    "image": "assets/photos/kebab.webp"
   },
   {
     "id": 50,
@@ -1547,7 +1547,7 @@ window.MEALS = [
       "Sebzeleri ekleyip orta ateşte yumuşayana kadar pişirin.",
       "Baharatını ayarlayıp yanında yoğurt veya salatayla servis edin."
     ],
-    "image": "assets/images/kasarli-kofte.svg"
+    "image": "assets/photos/kebab.webp"
   },
   {
     "id": 51,
@@ -1578,7 +1578,7 @@ window.MEALS = [
       "Sebzeleri ekleyip orta ateşte yumuşayana kadar pişirin.",
       "Baharatını ayarlayıp yanında yoğurt veya salatayla servis edin."
     ],
-    "image": "assets/images/mini-misket-kofte.svg"
+    "image": "assets/photos/kebab.webp"
   },
   {
     "id": 52,
@@ -1609,7 +1609,7 @@ window.MEALS = [
       "Sebzeleri ekleyip orta ateşte yumuşayana kadar pişirin.",
       "Baharatını ayarlayıp yanında yoğurt veya salatayla servis edin."
     ],
-    "image": "assets/images/yogurtlu-kofte-kasesi.svg"
+    "image": "assets/photos/home-kofte.webp"
   },
   {
     "id": 53,
@@ -1640,7 +1640,7 @@ window.MEALS = [
       "Sebzeleri ekleyip orta ateşte yumuşayana kadar pişirin.",
       "Baharatını ayarlayıp yanında yoğurt veya salatayla servis edin."
     ],
-    "image": "assets/images/domates-soslu-kofte.svg"
+    "image": "assets/photos/hero-hunkar.webp"
   },
   {
     "id": 54,
@@ -1671,7 +1671,7 @@ window.MEALS = [
       "Sebzeleri ekleyip orta ateşte yumuşayana kadar pişirin.",
       "Baharatını ayarlayıp yanında yoğurt veya salatayla servis edin."
     ],
-    "image": "assets/images/tek-tepsi-patates-kofte.svg"
+    "image": "assets/photos/hero-hunkar.webp"
   },
   {
     "id": 55,
@@ -1702,7 +1702,7 @@ window.MEALS = [
       "Sebzeleri ekleyip orta ateşte yumuşayana kadar pişirin.",
       "Baharatını ayarlayıp yanında yoğurt veya salatayla servis edin."
     ],
-    "image": "assets/images/hizli-et-sote.svg"
+    "image": "assets/photos/home-kofte.webp"
   },
   {
     "id": 56,
@@ -1733,7 +1733,7 @@ window.MEALS = [
       "Sebzeleri ekleyip orta ateşte yumuşayana kadar pişirin.",
       "Baharatını ayarlayıp yanında yoğurt veya salatayla servis edin."
     ],
-    "image": "assets/images/mantarli-et-sote.svg"
+    "image": "assets/photos/kebab.webp"
   },
   {
     "id": 57,
@@ -1764,7 +1764,7 @@ window.MEALS = [
       "Sebzeleri ekleyip orta ateşte yumuşayana kadar pişirin.",
       "Baharatını ayarlayıp yanında yoğurt veya salatayla servis edin."
     ],
-    "image": "assets/images/sebzeli-kiymali-kase.svg"
+    "image": "assets/photos/home-kofte.webp"
   },
   {
     "id": 58,
@@ -1795,7 +1795,7 @@ window.MEALS = [
       "Sebzeleri ekleyip orta ateşte yumuşayana kadar pişirin.",
       "Baharatını ayarlayıp yanında yoğurt veya salatayla servis edin."
     ],
-    "image": "assets/images/pratik-tas-kebabi.svg"
+    "image": "assets/photos/home-kofte.webp"
   },
   {
     "id": 59,
@@ -1826,7 +1826,7 @@ window.MEALS = [
       "Sebzeleri ekleyip orta ateşte yumuşayana kadar pişirin.",
       "Baharatını ayarlayıp yanında yoğurt veya salatayla servis edin."
     ],
-    "image": "assets/images/etli-fajita.svg"
+    "image": "assets/photos/hero-hunkar.webp"
   },
   {
     "id": 60,
@@ -1857,7 +1857,7 @@ window.MEALS = [
       "Sebzeleri ekleyip orta ateşte yumuşayana kadar pişirin.",
       "Baharatını ayarlayıp yanında yoğurt veya salatayla servis edin."
     ],
-    "image": "assets/images/kasap-kofte-sandvic.svg"
+    "image": "assets/photos/home-kofte.webp"
   },
   {
     "id": 61,
@@ -1888,7 +1888,7 @@ window.MEALS = [
       "Sebzeleri ekleyip orta ateşte yumuşayana kadar pişirin.",
       "Baharatını ayarlayıp yanında yoğurt veya salatayla servis edin."
     ],
-    "image": "assets/images/kiymali-patates-tavasi.svg"
+    "image": "assets/photos/kebab.webp"
   },
   {
     "id": 62,
@@ -1919,7 +1919,7 @@ window.MEALS = [
       "Sebzeleri ekleyip orta ateşte yumuşayana kadar pişirin.",
       "Baharatını ayarlayıp yanında yoğurt veya salatayla servis edin."
     ],
-    "image": "assets/images/biberli-bonfile-dilimleri.svg"
+    "image": "assets/photos/kebab.webp"
   },
   {
     "id": 63,
@@ -1950,7 +1950,7 @@ window.MEALS = [
       "Sebzeleri ve sosu ekleyip 8–10 dakika daha pişirin.",
       "Tavuğun tamamen piştiğini kontrol edip servis edin."
     ],
-    "image": "assets/images/firinda-balli-hardalli-tavuk.svg"
+    "image": "assets/photos/chicken.webp"
   },
   {
     "id": 64,
@@ -1981,7 +1981,7 @@ window.MEALS = [
       "Sebzeleri ve sosu ekleyip 8–10 dakika daha pişirin.",
       "Tavuğun tamamen piştiğini kontrol edip servis edin."
     ],
-    "image": "assets/images/kremali-mantarli-tavuk.svg"
+    "image": "assets/photos/chicken.webp"
   },
   {
     "id": 65,
@@ -2012,7 +2012,7 @@ window.MEALS = [
       "Sebzeleri ve sosu ekleyip 8–10 dakika daha pişirin.",
       "Tavuğun tamamen piştiğini kontrol edip servis edin."
     ],
-    "image": "assets/images/tavuk-fajita.svg"
+    "image": "assets/photos/kebab.webp"
   },
   {
     "id": 66,
@@ -2043,7 +2043,7 @@ window.MEALS = [
       "Sebzeleri ve sosu ekleyip 8–10 dakika daha pişirin.",
       "Tavuğun tamamen piştiğini kontrol edip servis edin."
     ],
-    "image": "assets/images/limonlu-kekikli-tavuk.svg"
+    "image": "assets/photos/chicken.webp"
   },
   {
     "id": 67,
@@ -2074,7 +2074,7 @@ window.MEALS = [
       "Sebzeleri ve sosu ekleyip 8–10 dakika daha pişirin.",
       "Tavuğun tamamen piştiğini kontrol edip servis edin."
     ],
-    "image": "assets/images/tavuklu-sebze-sote.svg"
+    "image": "assets/photos/chicken.webp"
   },
   {
     "id": 68,
@@ -2105,7 +2105,7 @@ window.MEALS = [
       "Sebzeleri ve sosu ekleyip 8–10 dakika daha pişirin.",
       "Tavuğun tamamen piştiğini kontrol edip servis edin."
     ],
-    "image": "assets/images/citir-firin-tavuk.svg"
+    "image": "assets/photos/chicken.webp"
   },
   {
     "id": 69,
@@ -2136,7 +2136,7 @@ window.MEALS = [
       "Sebzeleri ve sosu ekleyip 8–10 dakika daha pişirin.",
       "Tavuğun tamamen piştiğini kontrol edip servis edin."
     ],
-    "image": "assets/images/teriyaki-tavuk-kasesi.svg"
+    "image": "assets/photos/kebab.webp"
   },
   {
     "id": 70,
@@ -2167,7 +2167,7 @@ window.MEALS = [
       "Sebzeleri ve sosu ekleyip 8–10 dakika daha pişirin.",
       "Tavuğun tamamen piştiğini kontrol edip servis edin."
     ],
-    "image": "assets/images/kori-soslu-tavuk.svg"
+    "image": "assets/photos/chicken.webp"
   },
   {
     "id": 71,
@@ -2198,7 +2198,7 @@ window.MEALS = [
       "Sebzeleri ve sosu ekleyip 8–10 dakika daha pişirin.",
       "Tavuğun tamamen piştiğini kontrol edip servis edin."
     ],
-    "image": "assets/images/yogurt-marineli-tavuk-sis.svg"
+    "image": "assets/photos/kebab.webp"
   },
   {
     "id": 72,
@@ -2229,7 +2229,7 @@ window.MEALS = [
       "Sebzeleri ve sosu ekleyip 8–10 dakika daha pişirin.",
       "Tavuğun tamamen piştiğini kontrol edip servis edin."
     ],
-    "image": "assets/images/tavuklu-bulgur-pilavi.svg"
+    "image": "assets/photos/kebab.webp"
   },
   {
     "id": 73,
@@ -2260,7 +2260,7 @@ window.MEALS = [
       "Sebzeleri ve sosu ekleyip 8–10 dakika daha pişirin.",
       "Tavuğun tamamen piştiğini kontrol edip servis edin."
     ],
-    "image": "assets/images/firinda-tavuk-patates.svg"
+    "image": "assets/photos/chicken.webp"
   },
   {
     "id": 74,
@@ -2291,7 +2291,7 @@ window.MEALS = [
       "Sebzeleri ve sosu ekleyip 8–10 dakika daha pişirin.",
       "Tavuğun tamamen piştiğini kontrol edip servis edin."
     ],
-    "image": "assets/images/tavuklu-sezar-salata.svg"
+    "image": "assets/photos/kebab.webp"
   },
   {
     "id": 75,
@@ -2322,7 +2322,7 @@ window.MEALS = [
       "Sebzeleri ve sosu ekleyip 8–10 dakika daha pişirin.",
       "Tavuğun tamamen piştiğini kontrol edip servis edin."
     ],
-    "image": "assets/images/aci-tatli-soslu-tavuk.svg"
+    "image": "assets/photos/chicken.webp"
   },
   {
     "id": 76,
@@ -2353,7 +2353,7 @@ window.MEALS = [
       "Sebzeleri ve sosu ekleyip 8–10 dakika daha pişirin.",
       "Tavuğun tamamen piştiğini kontrol edip servis edin."
     ],
-    "image": "assets/images/tavuklu-quesadilla.svg"
+    "image": "assets/photos/chicken.webp"
   },
   {
     "id": 77,
@@ -2384,7 +2384,7 @@ window.MEALS = [
       "Sebzeleri ve sosu ekleyip 8–10 dakika daha pişirin.",
       "Tavuğun tamamen piştiğini kontrol edip servis edin."
     ],
-    "image": "assets/images/sarimsakli-parmesan-tavuk.svg"
+    "image": "assets/photos/kebab.webp"
   },
   {
     "id": 78,
@@ -2415,7 +2415,7 @@ window.MEALS = [
       "Sebzeleri ve sosu ekleyip 8–10 dakika daha pişirin.",
       "Tavuğun tamamen piştiğini kontrol edip servis edin."
     ],
-    "image": "assets/images/tavuklu-nohut-kasesi.svg"
+    "image": "assets/photos/chicken.webp"
   },
   {
     "id": 79,
@@ -2446,7 +2446,7 @@ window.MEALS = [
       "Ana malzeme ve kalan sebzeleri ekleyip kapağı kapalı pişirin.",
       "Baharatını ayarlayıp limon veya yoğurtla servis edin."
     ],
-    "image": "assets/images/nohutlu-sebze-kasesi.svg"
+    "image": "assets/photos/vegetables.webp"
   },
   {
     "id": 80,
@@ -2477,7 +2477,7 @@ window.MEALS = [
       "Ana malzeme ve kalan sebzeleri ekleyip kapağı kapalı pişirin.",
       "Baharatını ayarlayıp limon veya yoğurtla servis edin."
     ],
-    "image": "assets/images/mercimek-koftesi-tabagi.svg"
+    "image": "assets/photos/veg-eggplant.webp"
   },
   {
     "id": 81,
@@ -2508,7 +2508,7 @@ window.MEALS = [
       "Ana malzeme ve kalan sebzeleri ekleyip kapağı kapalı pişirin.",
       "Baharatını ayarlayıp limon veya yoğurtla servis edin."
     ],
-    "image": "assets/images/zeytinyagli-taze-fasulye.svg"
+    "image": "assets/photos/vegetables.webp"
   },
   {
     "id": 82,
@@ -2539,7 +2539,7 @@ window.MEALS = [
       "Ana malzeme ve kalan sebzeleri ekleyip kapağı kapalı pişirin.",
       "Baharatını ayarlayıp limon veya yoğurtla servis edin."
     ],
-    "image": "assets/images/sebzeli-bulgur-pilavi.svg"
+    "image": "assets/photos/vegetables.webp"
   },
   {
     "id": 83,
@@ -2570,7 +2570,7 @@ window.MEALS = [
       "Ana malzeme ve kalan sebzeleri ekleyip kapağı kapalı pişirin.",
       "Baharatını ayarlayıp limon veya yoğurtla servis edin."
     ],
-    "image": "assets/images/firinda-karnabahar.svg"
+    "image": "assets/photos/veg-eggplant.webp"
   },
   {
     "id": 84,
@@ -2601,7 +2601,7 @@ window.MEALS = [
       "Ana malzeme ve kalan sebzeleri ekleyip kapağı kapalı pişirin.",
       "Baharatını ayarlayıp limon veya yoğurtla servis edin."
     ],
-    "image": "assets/images/kabak-mucver.svg"
+    "image": "assets/photos/vegetables.webp"
   },
   {
     "id": 85,
@@ -2632,7 +2632,7 @@ window.MEALS = [
       "Ana malzeme ve kalan sebzeleri ekleyip kapağı kapalı pişirin.",
       "Baharatını ayarlayıp limon veya yoğurtla servis edin."
     ],
-    "image": "assets/images/yesil-mercimek-salatasi.svg"
+    "image": "assets/photos/home-beans.webp"
   },
   {
     "id": 86,
@@ -2663,7 +2663,7 @@ window.MEALS = [
       "Ana malzeme ve kalan sebzeleri ekleyip kapağı kapalı pişirin.",
       "Baharatını ayarlayıp limon veya yoğurtla servis edin."
     ],
-    "image": "assets/images/firinda-falafel-kasesi.svg"
+    "image": "assets/photos/veg-beans.webp"
   },
   {
     "id": 87,
@@ -2694,7 +2694,7 @@ window.MEALS = [
       "Ana malzeme ve kalan sebzeleri ekleyip kapağı kapalı pişirin.",
       "Baharatını ayarlayıp limon veya yoğurtla servis edin."
     ],
-    "image": "assets/images/sebzeli-omlet.svg"
+    "image": "assets/photos/veg-eggplant.webp"
   },
   {
     "id": 88,
@@ -2725,7 +2725,7 @@ window.MEALS = [
       "Ana malzeme ve kalan sebzeleri ekleyip kapağı kapalı pişirin.",
       "Baharatını ayarlayıp limon veya yoğurtla servis edin."
     ],
-    "image": "assets/images/peynirli-ispanak-tavasi.svg"
+    "image": "assets/photos/home-beans.webp"
   },
   {
     "id": 89,
@@ -2756,7 +2756,7 @@ window.MEALS = [
       "Ana malzeme ve kalan sebzeleri ekleyip kapağı kapalı pişirin.",
       "Baharatını ayarlayıp limon veya yoğurtla servis edin."
     ],
-    "image": "assets/images/nohutlu-ispanak-yemegi.svg"
+    "image": "assets/photos/veg-beans.webp"
   },
   {
     "id": 90,
@@ -2787,7 +2787,7 @@ window.MEALS = [
       "Ana malzeme ve kalan sebzeleri ekleyip kapağı kapalı pişirin.",
       "Baharatını ayarlayıp limon veya yoğurtla servis edin."
     ],
-    "image": "assets/images/mantar-stroganoff.svg"
+    "image": "assets/photos/veg-beans.webp"
   },
   {
     "id": 91,
@@ -2818,7 +2818,7 @@ window.MEALS = [
       "Ana malzeme ve kalan sebzeleri ekleyip kapağı kapalı pişirin.",
       "Baharatını ayarlayıp limon veya yoğurtla servis edin."
     ],
-    "image": "assets/images/kuru-fasulye-pratik.svg"
+    "image": "assets/photos/veg-beans.webp"
   },
   {
     "id": 92,
@@ -2849,7 +2849,7 @@ window.MEALS = [
       "Ana malzeme ve kalan sebzeleri ekleyip kapağı kapalı pişirin.",
       "Baharatını ayarlayıp limon veya yoğurtla servis edin."
     ],
-    "image": "assets/images/sebzeli-kuskus-kasesi.svg"
+    "image": "assets/photos/vegetables.webp"
   },
   {
     "id": 93,
@@ -2880,7 +2880,7 @@ window.MEALS = [
       "Sıcak suyu ekleyip yumuşayana kadar kaynatın.",
       "Gerekirse blenderdan geçirip baharatlarla tamamlayın."
     ],
-    "image": "assets/images/kirmizi-mercimek-corbasi.svg"
+    "image": "assets/photos/home-salad.webp"
   },
   {
     "id": 94,
@@ -2911,7 +2911,7 @@ window.MEALS = [
       "Sıcak suyu ekleyip yumuşayana kadar kaynatın.",
       "Gerekirse blenderdan geçirip baharatlarla tamamlayın."
     ],
-    "image": "assets/images/domates-corbasi.svg"
+    "image": "assets/photos/soups.webp"
   },
   {
     "id": 95,
@@ -2942,7 +2942,7 @@ window.MEALS = [
       "Sıcak suyu ekleyip yumuşayana kadar kaynatın.",
       "Gerekirse blenderdan geçirip baharatlarla tamamlayın."
     ],
-    "image": "assets/images/tavuklu-sehriye-corbasi.svg"
+    "image": "assets/photos/home-cacik.webp"
   },
   {
     "id": 96,
@@ -2973,7 +2973,7 @@ window.MEALS = [
       "Sıcak suyu ekleyip yumuşayana kadar kaynatın.",
       "Gerekirse blenderdan geçirip baharatlarla tamamlayın."
     ],
-    "image": "assets/images/ezogelin-corbasi.svg"
+    "image": "assets/photos/soups.webp"
   },
   {
     "id": 97,
@@ -3004,7 +3004,7 @@ window.MEALS = [
       "Sıcak suyu ekleyip yumuşayana kadar kaynatın.",
       "Gerekirse blenderdan geçirip baharatlarla tamamlayın."
     ],
-    "image": "assets/images/brokoli-corbasi.svg"
+    "image": "assets/photos/soups.webp"
   },
   {
     "id": 98,
@@ -3035,7 +3035,7 @@ window.MEALS = [
       "Sıcak suyu ekleyip yumuşayana kadar kaynatın.",
       "Gerekirse blenderdan geçirip baharatlarla tamamlayın."
     ],
-    "image": "assets/images/yogurtlu-yayla-corbasi.svg"
+    "image": "assets/photos/home-cacik.webp"
   },
   {
     "id": 99,
@@ -3066,7 +3066,7 @@ window.MEALS = [
       "Sıcak suyu ekleyip yumuşayana kadar kaynatın.",
       "Gerekirse blenderdan geçirip baharatlarla tamamlayın."
     ],
-    "image": "assets/images/misirli-ton-balikli-salata.svg"
+    "image": "assets/photos/home-cacik.webp"
   },
   {
     "id": 100,
@@ -3097,7 +3097,7 @@ window.MEALS = [
       "Sıcak suyu ekleyip yumuşayana kadar kaynatın.",
       "Gerekirse blenderdan geçirip baharatlarla tamamlayın."
     ],
-    "image": "assets/images/akdeniz-tavuk-salatasi.svg"
+    "image": "assets/photos/home-salad.webp"
   },
   {
     "id": 101,
@@ -3128,7 +3128,7 @@ window.MEALS = [
       "Sıcak suyu ekleyip yumuşayana kadar kaynatın.",
       "Gerekirse blenderdan geçirip baharatlarla tamamlayın."
     ],
-    "image": "assets/images/peynirli-kinoa-salatasi.svg"
+    "image": "assets/photos/home-cacik.webp"
   },
   {
     "id": 102,
@@ -3159,7 +3159,7 @@ window.MEALS = [
       "Sıcak suyu ekleyip yumuşayana kadar kaynatın.",
       "Gerekirse blenderdan geçirip baharatlarla tamamlayın."
     ],
-    "image": "assets/images/avokadolu-yumurta-kasesi.svg"
+    "image": "assets/photos/soup-lentil.webp"
   },
   {
     "id": 103,
@@ -3190,7 +3190,7 @@ window.MEALS = [
       "Balığı kalınlığına göre her yüzünü kontrollü pişirin.",
       "Limon ve taze yeşillikle hemen servis edin."
     ],
-    "image": "assets/images/firinda-somon.svg"
+    "image": "assets/photos/fish.webp"
   },
   {
     "id": 104,
@@ -3221,7 +3221,7 @@ window.MEALS = [
       "Balığı kalınlığına göre her yüzünü kontrollü pişirin.",
       "Limon ve taze yeşillikle hemen servis edin."
     ],
-    "image": "assets/images/limonlu-levrek.svg"
+    "image": "assets/photos/fish.webp"
   },
   {
     "id": 105,
@@ -3252,7 +3252,7 @@ window.MEALS = [
       "Balığı kalınlığına göre her yüzünü kontrollü pişirin.",
       "Limon ve taze yeşillikle hemen servis edin."
     ],
-    "image": "assets/images/tavada-cipura.svg"
+    "image": "assets/photos/fish.webp"
   },
   {
     "id": 106,
@@ -3283,7 +3283,7 @@ window.MEALS = [
       "Balığı kalınlığına göre her yüzünü kontrollü pişirin.",
       "Limon ve taze yeşillikle hemen servis edin."
     ],
-    "image": "assets/images/ton-balikli-pirinc-kasesi.svg"
+    "image": "assets/photos/fish.webp"
   },
   {
     "id": 107,
@@ -3314,7 +3314,7 @@ window.MEALS = [
       "Balığı kalınlığına göre her yüzünü kontrollü pişirin.",
       "Limon ve taze yeşillikle hemen servis edin."
     ],
-    "image": "assets/images/firinda-sebzeli-balik.svg"
+    "image": "assets/photos/fish.webp"
   },
   {
     "id": 108,
@@ -3345,7 +3345,7 @@ window.MEALS = [
       "Balığı kalınlığına göre her yüzünü kontrollü pişirin.",
       "Limon ve taze yeşillikle hemen servis edin."
     ],
-    "image": "assets/images/somonlu-noodle.svg"
+    "image": "assets/photos/fish.webp"
   },
   {
     "id": 109,
@@ -3376,7 +3376,7 @@ window.MEALS = [
       "Balığı kalınlığına göre her yüzünü kontrollü pişirin.",
       "Limon ve taze yeşillikle hemen servis edin."
     ],
-    "image": "assets/images/balik-taco.svg"
+    "image": "assets/photos/fish.webp"
   },
   {
     "id": 110,
@@ -3407,7 +3407,7 @@ window.MEALS = [
       "Balığı kalınlığına göre her yüzünü kontrollü pişirin.",
       "Limon ve taze yeşillikle hemen servis edin."
     ],
-    "image": "assets/images/karidesli-sebze-tava.svg"
+    "image": "assets/photos/fish.webp"
   },
   {
     "id": 111,
@@ -3438,7 +3438,7 @@ window.MEALS = [
       "Balığı kalınlığına göre her yüzünü kontrollü pişirin.",
       "Limon ve taze yeşillikle hemen servis edin."
     ],
-    "image": "assets/images/ton-balikli-patates-salatasi.svg"
+    "image": "assets/photos/fish.webp"
   },
   {
     "id": 112,
@@ -3469,6 +3469,3350 @@ window.MEALS = [
       "Balığı kalınlığına göre her yüzünü kontrollü pişirin.",
       "Limon ve taze yeşillikle hemen servis edin."
     ],
-    "image": "assets/images/hardalli-somon-kasesi.svg"
+    "image": "assets/photos/fish.webp"
+  },
+  {
+    "id": 113,
+    "slug": "karniyarik",
+    "name": "Karnıyarık",
+    "category": "Türk Ev Yemekleri",
+    "mainIngredient": "patlıcan ve dana kıyma",
+    "time": 33,
+    "calories": 516,
+    "protein": 24,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Patlıcan ve dana kıyma ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g patlıcan ve dana kıyma",
+      "1 küçük soğan",
+      "1 domates",
+      "1 kapya biber",
+      "2 yemek kaşığı zeytinyağı",
+      "1 su bardağı sıcak su",
+      "Tuz, karabiber ve kekik"
+    ],
+    "steps": [
+      "Ana malzemeyi ve sebzeleri lokmalık hazırlayın.",
+      "Soğanı zeytinyağında yumuşatıp ana malzemeyi yüksek ateşte mühürleyin.",
+      "Domates, biber ve sıcak suyu ekleyip kapağı kapalı pişirin.",
+      "Baharatını ayarlayıp yoğurt veya salatayla sıcak servis edin."
+    ],
+    "image": "assets/photos/hero-hunkar.webp"
+  },
+  {
+    "id": 114,
+    "slug": "hunkar-begendi",
+    "name": "Hünkar Beğendi",
+    "category": "Türk Ev Yemekleri",
+    "mainIngredient": "dana eti ve köz patlıcan",
+    "time": 39,
+    "calories": 538,
+    "protein": 26,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Dana eti ve köz patlıcan ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g dana eti ve köz patlıcan",
+      "1 küçük soğan",
+      "1 domates",
+      "1 kapya biber",
+      "2 yemek kaşığı zeytinyağı",
+      "1 su bardağı sıcak su",
+      "Tuz, karabiber ve kekik"
+    ],
+    "steps": [
+      "Ana malzemeyi ve sebzeleri lokmalık hazırlayın.",
+      "Soğanı zeytinyağında yumuşatıp ana malzemeyi yüksek ateşte mühürleyin.",
+      "Domates, biber ve sıcak suyu ekleyip kapağı kapalı pişirin.",
+      "Baharatını ayarlayıp yoğurt veya salatayla sıcak servis edin."
+    ],
+    "image": "assets/photos/hero-hunkar.webp"
+  },
+  {
+    "id": 115,
+    "slug": "etli-nohut",
+    "name": "Etli Nohut",
+    "category": "Türk Ev Yemekleri",
+    "mainIngredient": "nohut ve dana kuşbaşı",
+    "time": 42,
+    "calories": 560,
+    "protein": 28,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Nohut ve dana kuşbaşı ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g nohut ve dana kuşbaşı",
+      "1 küçük soğan",
+      "1 domates",
+      "1 kapya biber",
+      "2 yemek kaşığı zeytinyağı",
+      "1 su bardağı sıcak su",
+      "Tuz, karabiber ve kekik"
+    ],
+    "steps": [
+      "Ana malzemeyi ve sebzeleri lokmalık hazırlayın.",
+      "Soğanı zeytinyağında yumuşatıp ana malzemeyi yüksek ateşte mühürleyin.",
+      "Domates, biber ve sıcak suyu ekleyip kapağı kapalı pişirin.",
+      "Baharatını ayarlayıp yoğurt veya salatayla sıcak servis edin."
+    ],
+    "image": "assets/photos/home-beans.webp"
+  },
+  {
+    "id": 116,
+    "slug": "etli-bezelye",
+    "name": "Etli Bezelye",
+    "category": "Türk Ev Yemekleri",
+    "mainIngredient": "bezelye ve dana eti",
+    "time": 45,
+    "calories": 582,
+    "protein": 30,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Bezelye ve dana eti ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g bezelye ve dana eti",
+      "1 küçük soğan",
+      "1 domates",
+      "1 kapya biber",
+      "2 yemek kaşığı zeytinyağı",
+      "1 su bardağı sıcak su",
+      "Tuz, karabiber ve kekik"
+    ],
+    "steps": [
+      "Ana malzemeyi ve sebzeleri lokmalık hazırlayın.",
+      "Soğanı zeytinyağında yumuşatıp ana malzemeyi yüksek ateşte mühürleyin.",
+      "Domates, biber ve sıcak suyu ekleyip kapağı kapalı pişirin.",
+      "Baharatını ayarlayıp yoğurt veya salatayla sıcak servis edin."
+    ],
+    "image": "assets/photos/home-beans.webp"
+  },
+  {
+    "id": 117,
+    "slug": "tavuklu-bamya",
+    "name": "Tavuklu Bamya",
+    "category": "Türk Ev Yemekleri",
+    "mainIngredient": "bamya ve tavuk",
+    "time": 36,
+    "calories": 604,
+    "protein": 24,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Bamya ve tavuk ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g bamya ve tavuk",
+      "1 küçük soğan",
+      "1 domates",
+      "1 kapya biber",
+      "2 yemek kaşığı zeytinyağı",
+      "1 su bardağı sıcak su",
+      "Tuz, karabiber ve kekik"
+    ],
+    "steps": [
+      "Ana malzemeyi ve sebzeleri lokmalık hazırlayın.",
+      "Soğanı zeytinyağında yumuşatıp ana malzemeyi yüksek ateşte mühürleyin.",
+      "Domates, biber ve sıcak suyu ekleyip kapağı kapalı pişirin.",
+      "Baharatını ayarlayıp yoğurt veya salatayla sıcak servis edin."
+    ],
+    "image": "assets/photos/home-beans.webp"
+  },
+  {
+    "id": 118,
+    "slug": "patlican-musakka",
+    "name": "Patlıcan Musakka",
+    "category": "Türk Ev Yemekleri",
+    "mainIngredient": "patlıcan ve kıyma",
+    "time": 36,
+    "calories": 516,
+    "protein": 26,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Patlıcan ve kıyma ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g patlıcan ve kıyma",
+      "1 küçük soğan",
+      "1 domates",
+      "1 kapya biber",
+      "2 yemek kaşığı zeytinyağı",
+      "1 su bardağı sıcak su",
+      "Tuz, karabiber ve kekik"
+    ],
+    "steps": [
+      "Ana malzemeyi ve sebzeleri lokmalık hazırlayın.",
+      "Soğanı zeytinyağında yumuşatıp ana malzemeyi yüksek ateşte mühürleyin.",
+      "Domates, biber ve sıcak suyu ekleyip kapağı kapalı pişirin.",
+      "Baharatını ayarlayıp yoğurt veya salatayla sıcak servis edin."
+    ],
+    "image": "assets/photos/home.webp"
+  },
+  {
+    "id": 119,
+    "slug": "firinda-sebzeli-guvec",
+    "name": "Fırında Sebzeli Güveç",
+    "category": "Türk Ev Yemekleri",
+    "mainIngredient": "mevsim sebzeleri",
+    "time": 42,
+    "calories": 538,
+    "protein": 28,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Mevsim sebzeleri ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g mevsim sebzeleri",
+      "1 küçük soğan",
+      "1 domates",
+      "1 kapya biber",
+      "2 yemek kaşığı zeytinyağı",
+      "1 su bardağı sıcak su",
+      "Tuz, karabiber ve kekik"
+    ],
+    "steps": [
+      "Ana malzemeyi ve sebzeleri lokmalık hazırlayın.",
+      "Soğanı zeytinyağında yumuşatıp ana malzemeyi yüksek ateşte mühürleyin.",
+      "Domates, biber ve sıcak suyu ekleyip kapağı kapalı pişirin.",
+      "Baharatını ayarlayıp yoğurt veya salatayla sıcak servis edin."
+    ],
+    "image": "assets/photos/hero-hunkar.webp"
+  },
+  {
+    "id": 120,
+    "slug": "tencerede-tavuk-kapama",
+    "name": "Tencerede Tavuk Kapama",
+    "category": "Türk Ev Yemekleri",
+    "mainIngredient": "tavuk ve pirinç",
+    "time": 45,
+    "calories": 560,
+    "protein": 30,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Tavuk ve pirinç ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g tavuk ve pirinç",
+      "1 küçük soğan",
+      "1 domates",
+      "1 kapya biber",
+      "2 yemek kaşığı zeytinyağı",
+      "1 su bardağı sıcak su",
+      "Tuz, karabiber ve kekik"
+    ],
+    "steps": [
+      "Ana malzemeyi ve sebzeleri lokmalık hazırlayın.",
+      "Soğanı zeytinyağında yumuşatıp ana malzemeyi yüksek ateşte mühürleyin.",
+      "Domates, biber ve sıcak suyu ekleyip kapağı kapalı pişirin.",
+      "Baharatını ayarlayıp yoğurt veya salatayla sıcak servis edin."
+    ],
+    "image": "assets/photos/home-beans.webp"
+  },
+  {
+    "id": 121,
+    "slug": "kagit-kebabi",
+    "name": "Kağıt Kebabı",
+    "category": "Türk Ev Yemekleri",
+    "mainIngredient": "dana eti ve sebze",
+    "time": 36,
+    "calories": 582,
+    "protein": 24,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Dana eti ve sebze ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g dana eti ve sebze",
+      "1 küçük soğan",
+      "1 domates",
+      "1 kapya biber",
+      "2 yemek kaşığı zeytinyağı",
+      "1 su bardağı sıcak su",
+      "Tuz, karabiber ve kekik"
+    ],
+    "steps": [
+      "Ana malzemeyi ve sebzeleri lokmalık hazırlayın.",
+      "Soğanı zeytinyağında yumuşatıp ana malzemeyi yüksek ateşte mühürleyin.",
+      "Domates, biber ve sıcak suyu ekleyip kapağı kapalı pişirin.",
+      "Baharatını ayarlayıp yoğurt veya salatayla sıcak servis edin."
+    ],
+    "image": "assets/photos/home.webp"
+  },
+  {
+    "id": 122,
+    "slug": "orman-kebabi",
+    "name": "Orman Kebabı",
+    "category": "Türk Ev Yemekleri",
+    "mainIngredient": "dana eti ve bezelye",
+    "time": 39,
+    "calories": 604,
+    "protein": 26,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Dana eti ve bezelye ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g dana eti ve bezelye",
+      "1 küçük soğan",
+      "1 domates",
+      "1 kapya biber",
+      "2 yemek kaşığı zeytinyağı",
+      "1 su bardağı sıcak su",
+      "Tuz, karabiber ve kekik"
+    ],
+    "steps": [
+      "Ana malzemeyi ve sebzeleri lokmalık hazırlayın.",
+      "Soğanı zeytinyağında yumuşatıp ana malzemeyi yüksek ateşte mühürleyin.",
+      "Domates, biber ve sıcak suyu ekleyip kapağı kapalı pişirin.",
+      "Baharatını ayarlayıp yoğurt veya salatayla sıcak servis edin."
+    ],
+    "image": "assets/photos/home.webp"
+  },
+  {
+    "id": 123,
+    "slug": "dalyan-kofte",
+    "name": "Dalyan Köfte",
+    "category": "Türk Ev Yemekleri",
+    "mainIngredient": "dana kıyma ve yumurta",
+    "time": 39,
+    "calories": 516,
+    "protein": 28,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Dana kıyma ve yumurta ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g dana kıyma ve yumurta",
+      "1 küçük soğan",
+      "1 domates",
+      "1 kapya biber",
+      "2 yemek kaşığı zeytinyağı",
+      "1 su bardağı sıcak su",
+      "Tuz, karabiber ve kekik"
+    ],
+    "steps": [
+      "Ana malzemeyi ve sebzeleri lokmalık hazırlayın.",
+      "Soğanı zeytinyağında yumuşatıp ana malzemeyi yüksek ateşte mühürleyin.",
+      "Domates, biber ve sıcak suyu ekleyip kapağı kapalı pişirin.",
+      "Baharatını ayarlayıp yoğurt veya salatayla sıcak servis edin."
+    ],
+    "image": "assets/photos/home.webp"
+  },
+  {
+    "id": 124,
+    "slug": "sulu-kofte",
+    "name": "Sulu Köfte",
+    "category": "Türk Ev Yemekleri",
+    "mainIngredient": "misket köfte ve patates",
+    "time": 45,
+    "calories": 538,
+    "protein": 30,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Misket köfte ve patates ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g misket köfte ve patates",
+      "1 küçük soğan",
+      "1 domates",
+      "1 kapya biber",
+      "2 yemek kaşığı zeytinyağı",
+      "1 su bardağı sıcak su",
+      "Tuz, karabiber ve kekik"
+    ],
+    "steps": [
+      "Ana malzemeyi ve sebzeleri lokmalık hazırlayın.",
+      "Soğanı zeytinyağında yumuşatıp ana malzemeyi yüksek ateşte mühürleyin.",
+      "Domates, biber ve sıcak suyu ekleyip kapağı kapalı pişirin.",
+      "Baharatını ayarlayıp yoğurt veya salatayla sıcak servis edin."
+    ],
+    "image": "assets/photos/home-beans.webp"
+  },
+  {
+    "id": 125,
+    "slug": "eksili-kofte",
+    "name": "Ekşili Köfte",
+    "category": "Türk Ev Yemekleri",
+    "mainIngredient": "köfte ve limon",
+    "time": 36,
+    "calories": 560,
+    "protein": 24,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Köfte ve limon ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g köfte ve limon",
+      "1 küçük soğan",
+      "1 domates",
+      "1 kapya biber",
+      "2 yemek kaşığı zeytinyağı",
+      "1 su bardağı sıcak su",
+      "Tuz, karabiber ve kekik"
+    ],
+    "steps": [
+      "Ana malzemeyi ve sebzeleri lokmalık hazırlayın.",
+      "Soğanı zeytinyağında yumuşatıp ana malzemeyi yüksek ateşte mühürleyin.",
+      "Domates, biber ve sıcak suyu ekleyip kapağı kapalı pişirin.",
+      "Baharatını ayarlayıp yoğurt veya salatayla sıcak servis edin."
+    ],
+    "image": "assets/photos/home.webp"
+  },
+  {
+    "id": 126,
+    "slug": "firinda-kasarli-karnabahar",
+    "name": "Fırında Kaşarlı Karnabahar",
+    "category": "Türk Ev Yemekleri",
+    "mainIngredient": "karnabahar ve kaşar",
+    "time": 39,
+    "calories": 582,
+    "protein": 26,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Karnabahar ve kaşar ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g karnabahar ve kaşar",
+      "1 küçük soğan",
+      "1 domates",
+      "1 kapya biber",
+      "2 yemek kaşığı zeytinyağı",
+      "1 su bardağı sıcak su",
+      "Tuz, karabiber ve kekik"
+    ],
+    "steps": [
+      "Ana malzemeyi ve sebzeleri lokmalık hazırlayın.",
+      "Soğanı zeytinyağında yumuşatıp ana malzemeyi yüksek ateşte mühürleyin.",
+      "Domates, biber ve sıcak suyu ekleyip kapağı kapalı pişirin.",
+      "Baharatını ayarlayıp yoğurt veya salatayla sıcak servis edin."
+    ],
+    "image": "assets/photos/hero-hunkar.webp"
+  },
+  {
+    "id": 127,
+    "slug": "tavuklu-sultan-kebabi",
+    "name": "Tavuklu Sultan Kebabı",
+    "category": "Türk Ev Yemekleri",
+    "mainIngredient": "tavuk ve yufka",
+    "time": 42,
+    "calories": 604,
+    "protein": 28,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Tavuk ve yufka ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g tavuk ve yufka",
+      "1 küçük soğan",
+      "1 domates",
+      "1 kapya biber",
+      "2 yemek kaşığı zeytinyağı",
+      "1 su bardağı sıcak su",
+      "Tuz, karabiber ve kekik"
+    ],
+    "steps": [
+      "Ana malzemeyi ve sebzeleri lokmalık hazırlayın.",
+      "Soğanı zeytinyağında yumuşatıp ana malzemeyi yüksek ateşte mühürleyin.",
+      "Domates, biber ve sıcak suyu ekleyip kapağı kapalı pişirin.",
+      "Baharatını ayarlayıp yoğurt veya salatayla sıcak servis edin."
+    ],
+    "image": "assets/photos/home-kofte.webp"
+  },
+  {
+    "id": 128,
+    "slug": "patates-oturtma",
+    "name": "Patates Oturtma",
+    "category": "Türk Ev Yemekleri",
+    "mainIngredient": "patates ve kıyma",
+    "time": 42,
+    "calories": 516,
+    "protein": 30,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Patates ve kıyma ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g patates ve kıyma",
+      "1 küçük soğan",
+      "1 domates",
+      "1 kapya biber",
+      "2 yemek kaşığı zeytinyağı",
+      "1 su bardağı sıcak su",
+      "Tuz, karabiber ve kekik"
+    ],
+    "steps": [
+      "Ana malzemeyi ve sebzeleri lokmalık hazırlayın.",
+      "Soğanı zeytinyağında yumuşatıp ana malzemeyi yüksek ateşte mühürleyin.",
+      "Domates, biber ve sıcak suyu ekleyip kapağı kapalı pişirin.",
+      "Baharatını ayarlayıp yoğurt veya salatayla sıcak servis edin."
+    ],
+    "image": "assets/photos/hero-hunkar.webp"
+  },
+  {
+    "id": 129,
+    "slug": "firinda-pirasa-mucveri",
+    "name": "Fırında Pırasa Mücveri",
+    "category": "Türk Ev Yemekleri",
+    "mainIngredient": "pırasa ve yumurta",
+    "time": 36,
+    "calories": 538,
+    "protein": 24,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Pırasa ve yumurta ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g pırasa ve yumurta",
+      "1 küçük soğan",
+      "1 domates",
+      "1 kapya biber",
+      "2 yemek kaşığı zeytinyağı",
+      "1 su bardağı sıcak su",
+      "Tuz, karabiber ve kekik"
+    ],
+    "steps": [
+      "Ana malzemeyi ve sebzeleri lokmalık hazırlayın.",
+      "Soğanı zeytinyağında yumuşatıp ana malzemeyi yüksek ateşte mühürleyin.",
+      "Domates, biber ve sıcak suyu ekleyip kapağı kapalı pişirin.",
+      "Baharatını ayarlayıp yoğurt veya salatayla sıcak servis edin."
+    ],
+    "image": "assets/photos/home-kofte.webp"
+  },
+  {
+    "id": 130,
+    "slug": "tavuklu-sebze-turlusu",
+    "name": "Tavuklu Sebze Türlüsü",
+    "category": "Türk Ev Yemekleri",
+    "mainIngredient": "tavuk ve mevsim sebzeleri",
+    "time": 39,
+    "calories": 560,
+    "protein": 26,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Tavuk ve mevsim sebzeleri ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g tavuk ve mevsim sebzeleri",
+      "1 küçük soğan",
+      "1 domates",
+      "1 kapya biber",
+      "2 yemek kaşığı zeytinyağı",
+      "1 su bardağı sıcak su",
+      "Tuz, karabiber ve kekik"
+    ],
+    "steps": [
+      "Ana malzemeyi ve sebzeleri lokmalık hazırlayın.",
+      "Soğanı zeytinyağında yumuşatıp ana malzemeyi yüksek ateşte mühürleyin.",
+      "Domates, biber ve sıcak suyu ekleyip kapağı kapalı pişirin.",
+      "Baharatını ayarlayıp yoğurt veya salatayla sıcak servis edin."
+    ],
+    "image": "assets/photos/home.webp"
+  },
+  {
+    "id": 131,
+    "slug": "yogurtlu-pazi-sarmasi",
+    "name": "Yoğurtlu Pazı Sarması",
+    "category": "Türk Ev Yemekleri",
+    "mainIngredient": "pazı ve pirinç",
+    "time": 42,
+    "calories": 582,
+    "protein": 28,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Pazı ve pirinç ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g pazı ve pirinç",
+      "1 küçük soğan",
+      "1 domates",
+      "1 kapya biber",
+      "2 yemek kaşığı zeytinyağı",
+      "1 su bardağı sıcak su",
+      "Tuz, karabiber ve kekik"
+    ],
+    "steps": [
+      "Ana malzemeyi ve sebzeleri lokmalık hazırlayın.",
+      "Soğanı zeytinyağında yumuşatıp ana malzemeyi yüksek ateşte mühürleyin.",
+      "Domates, biber ve sıcak suyu ekleyip kapağı kapalı pişirin.",
+      "Baharatını ayarlayıp yoğurt veya salatayla sıcak servis edin."
+    ],
+    "image": "assets/photos/home-kofte.webp"
+  },
+  {
+    "id": 132,
+    "slug": "tepsi-kebabi",
+    "name": "Tepsi Kebabı",
+    "category": "Türk Ev Yemekleri",
+    "mainIngredient": "kıyma ve biber",
+    "time": 45,
+    "calories": 604,
+    "protein": 30,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Kıyma ve biber ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g kıyma ve biber",
+      "1 küçük soğan",
+      "1 domates",
+      "1 kapya biber",
+      "2 yemek kaşığı zeytinyağı",
+      "1 su bardağı sıcak su",
+      "Tuz, karabiber ve kekik"
+    ],
+    "steps": [
+      "Ana malzemeyi ve sebzeleri lokmalık hazırlayın.",
+      "Soğanı zeytinyağında yumuşatıp ana malzemeyi yüksek ateşte mühürleyin.",
+      "Domates, biber ve sıcak suyu ekleyip kapağı kapalı pişirin.",
+      "Baharatını ayarlayıp yoğurt veya salatayla sıcak servis edin."
+    ],
+    "image": "assets/photos/home-beans.webp"
+  },
+  {
+    "id": 133,
+    "slug": "adana-kebap",
+    "name": "Adana Kebap",
+    "category": "Kebap & Izgara",
+    "mainIngredient": "dana-kuzu kıyma",
+    "time": 29,
+    "calories": 566,
+    "protein": 32,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Dana-kuzu kıyma ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g dana-kuzu kıyma",
+      "1 küçük soğan",
+      "1 kapya biber",
+      "1 yemek kaşığı zeytinyağı",
+      "Kimyon, kekik, tuz ve karabiber",
+      "Servis için maydanoz"
+    ],
+    "steps": [
+      "Ana malzemeyi baharat, soğan ve zeytinyağıyla harmanlayın.",
+      "Döküm tavayı veya ızgarayı yüksek ateşte iyice ısıtın.",
+      "Porsiyonları çevirerek dışı kızarıp içi pişene kadar 12–15 dakika pişirin.",
+      "Maydanoz, sumaklı soğan ve lavaşla sıcak servis edin."
+    ],
+    "image": "assets/photos/kebab.webp"
+  },
+  {
+    "id": 134,
+    "slug": "urfa-kebap",
+    "name": "Urfa Kebap",
+    "category": "Kebap & Izgara",
+    "mainIngredient": "az acılı kıyma",
+    "time": 35,
+    "calories": 588,
+    "protein": 34,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Az acılı kıyma ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g az acılı kıyma",
+      "1 küçük soğan",
+      "1 kapya biber",
+      "1 yemek kaşığı zeytinyağı",
+      "Kimyon, kekik, tuz ve karabiber",
+      "Servis için maydanoz"
+    ],
+    "steps": [
+      "Ana malzemeyi baharat, soğan ve zeytinyağıyla harmanlayın.",
+      "Döküm tavayı veya ızgarayı yüksek ateşte iyice ısıtın.",
+      "Porsiyonları çevirerek dışı kızarıp içi pişene kadar 12–15 dakika pişirin.",
+      "Maydanoz, sumaklı soğan ve lavaşla sıcak servis edin."
+    ],
+    "image": "assets/photos/home-kofte.webp"
+  },
+  {
+    "id": 135,
+    "slug": "beyti-kebap",
+    "name": "Beyti Kebap",
+    "category": "Kebap & Izgara",
+    "mainIngredient": "köfte ve lavaş",
+    "time": 38,
+    "calories": 610,
+    "protein": 36,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Köfte ve lavaş ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g köfte ve lavaş",
+      "1 küçük soğan",
+      "1 kapya biber",
+      "1 yemek kaşığı zeytinyağı",
+      "Kimyon, kekik, tuz ve karabiber",
+      "Servis için maydanoz"
+    ],
+    "steps": [
+      "Ana malzemeyi baharat, soğan ve zeytinyağıyla harmanlayın.",
+      "Döküm tavayı veya ızgarayı yüksek ateşte iyice ısıtın.",
+      "Porsiyonları çevirerek dışı kızarıp içi pişene kadar 12–15 dakika pişirin.",
+      "Maydanoz, sumaklı soğan ve lavaşla sıcak servis edin."
+    ],
+    "image": "assets/photos/home-kofte.webp"
+  },
+  {
+    "id": 136,
+    "slug": "patlican-kebabi",
+    "name": "Patlıcan Kebabı",
+    "category": "Kebap & Izgara",
+    "mainIngredient": "köfte ve patlıcan",
+    "time": 41,
+    "calories": 632,
+    "protein": 38,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Köfte ve patlıcan ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g köfte ve patlıcan",
+      "1 küçük soğan",
+      "1 kapya biber",
+      "1 yemek kaşığı zeytinyağı",
+      "Kimyon, kekik, tuz ve karabiber",
+      "Servis için maydanoz"
+    ],
+    "steps": [
+      "Ana malzemeyi baharat, soğan ve zeytinyağıyla harmanlayın.",
+      "Döküm tavayı veya ızgarayı yüksek ateşte iyice ısıtın.",
+      "Porsiyonları çevirerek dışı kızarıp içi pişene kadar 12–15 dakika pişirin.",
+      "Maydanoz, sumaklı soğan ve lavaşla sıcak servis edin."
+    ],
+    "image": "assets/photos/kebab.webp"
+  },
+  {
+    "id": 137,
+    "slug": "ali-nazik-kebabi",
+    "name": "Ali Nazik Kebabı",
+    "category": "Kebap & Izgara",
+    "mainIngredient": "kıyma ve köz patlıcan",
+    "time": 32,
+    "calories": 654,
+    "protein": 32,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Kıyma ve köz patlıcan ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g kıyma ve köz patlıcan",
+      "1 küçük soğan",
+      "1 kapya biber",
+      "1 yemek kaşığı zeytinyağı",
+      "Kimyon, kekik, tuz ve karabiber",
+      "Servis için maydanoz"
+    ],
+    "steps": [
+      "Ana malzemeyi baharat, soğan ve zeytinyağıyla harmanlayın.",
+      "Döküm tavayı veya ızgarayı yüksek ateşte iyice ısıtın.",
+      "Porsiyonları çevirerek dışı kızarıp içi pişene kadar 12–15 dakika pişirin.",
+      "Maydanoz, sumaklı soğan ve lavaşla sıcak servis edin."
+    ],
+    "image": "assets/photos/kebab.webp"
+  },
+  {
+    "id": 138,
+    "slug": "tavuk-sis",
+    "name": "Tavuk Şiş",
+    "category": "Kebap & Izgara",
+    "mainIngredient": "tavuk göğsü",
+    "time": 32,
+    "calories": 566,
+    "protein": 34,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Tavuk göğsü ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g tavuk göğsü",
+      "1 küçük soğan",
+      "1 kapya biber",
+      "1 yemek kaşığı zeytinyağı",
+      "Kimyon, kekik, tuz ve karabiber",
+      "Servis için maydanoz"
+    ],
+    "steps": [
+      "Ana malzemeyi baharat, soğan ve zeytinyağıyla harmanlayın.",
+      "Döküm tavayı veya ızgarayı yüksek ateşte iyice ısıtın.",
+      "Porsiyonları çevirerek dışı kızarıp içi pişene kadar 12–15 dakika pişirin.",
+      "Maydanoz, sumaklı soğan ve lavaşla sıcak servis edin."
+    ],
+    "image": "assets/photos/kebab.webp"
+  },
+  {
+    "id": 139,
+    "slug": "cop-sis",
+    "name": "Çöp Şiş",
+    "category": "Kebap & Izgara",
+    "mainIngredient": "dana eti",
+    "time": 38,
+    "calories": 588,
+    "protein": 36,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Dana eti ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g dana eti",
+      "1 küçük soğan",
+      "1 kapya biber",
+      "1 yemek kaşığı zeytinyağı",
+      "Kimyon, kekik, tuz ve karabiber",
+      "Servis için maydanoz"
+    ],
+    "steps": [
+      "Ana malzemeyi baharat, soğan ve zeytinyağıyla harmanlayın.",
+      "Döküm tavayı veya ızgarayı yüksek ateşte iyice ısıtın.",
+      "Porsiyonları çevirerek dışı kızarıp içi pişene kadar 12–15 dakika pişirin.",
+      "Maydanoz, sumaklı soğan ve lavaşla sıcak servis edin."
+    ],
+    "image": "assets/photos/kebab.webp"
+  },
+  {
+    "id": 140,
+    "slug": "izgara-kanat",
+    "name": "Izgara Kanat",
+    "category": "Kebap & Izgara",
+    "mainIngredient": "tavuk kanat",
+    "time": 41,
+    "calories": 610,
+    "protein": 38,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Tavuk kanat ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g tavuk kanat",
+      "1 küçük soğan",
+      "1 kapya biber",
+      "1 yemek kaşığı zeytinyağı",
+      "Kimyon, kekik, tuz ve karabiber",
+      "Servis için maydanoz"
+    ],
+    "steps": [
+      "Ana malzemeyi baharat, soğan ve zeytinyağıyla harmanlayın.",
+      "Döküm tavayı veya ızgarayı yüksek ateşte iyice ısıtın.",
+      "Porsiyonları çevirerek dışı kızarıp içi pişene kadar 12–15 dakika pişirin.",
+      "Maydanoz, sumaklı soğan ve lavaşla sıcak servis edin."
+    ],
+    "image": "assets/photos/kebab.webp"
+  },
+  {
+    "id": 141,
+    "slug": "kasap-kofte",
+    "name": "Kasap Köfte",
+    "category": "Kebap & Izgara",
+    "mainIngredient": "dana kıyma",
+    "time": 32,
+    "calories": 632,
+    "protein": 32,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Dana kıyma ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g dana kıyma",
+      "1 küçük soğan",
+      "1 kapya biber",
+      "1 yemek kaşığı zeytinyağı",
+      "Kimyon, kekik, tuz ve karabiber",
+      "Servis için maydanoz"
+    ],
+    "steps": [
+      "Ana malzemeyi baharat, soğan ve zeytinyağıyla harmanlayın.",
+      "Döküm tavayı veya ızgarayı yüksek ateşte iyice ısıtın.",
+      "Porsiyonları çevirerek dışı kızarıp içi pişene kadar 12–15 dakika pişirin.",
+      "Maydanoz, sumaklı soğan ve lavaşla sıcak servis edin."
+    ],
+    "image": "assets/photos/home-kofte.webp"
+  },
+  {
+    "id": 142,
+    "slug": "tekirdag-koftesi",
+    "name": "Tekirdağ Köftesi",
+    "category": "Kebap & Izgara",
+    "mainIngredient": "dana kıyma ve irmik",
+    "time": 35,
+    "calories": 654,
+    "protein": 34,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Dana kıyma ve irmik ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g dana kıyma ve irmik",
+      "1 küçük soğan",
+      "1 kapya biber",
+      "1 yemek kaşığı zeytinyağı",
+      "Kimyon, kekik, tuz ve karabiber",
+      "Servis için maydanoz"
+    ],
+    "steps": [
+      "Ana malzemeyi baharat, soğan ve zeytinyağıyla harmanlayın.",
+      "Döküm tavayı veya ızgarayı yüksek ateşte iyice ısıtın.",
+      "Porsiyonları çevirerek dışı kızarıp içi pişene kadar 12–15 dakika pişirin.",
+      "Maydanoz, sumaklı soğan ve lavaşla sıcak servis edin."
+    ],
+    "image": "assets/photos/home-kofte.webp"
+  },
+  {
+    "id": 143,
+    "slug": "akcaabat-koftesi",
+    "name": "Akçaabat Köftesi",
+    "category": "Kebap & Izgara",
+    "mainIngredient": "dana kıyma ve sarımsak",
+    "time": 35,
+    "calories": 566,
+    "protein": 36,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Dana kıyma ve sarımsak ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g dana kıyma ve sarımsak",
+      "1 küçük soğan",
+      "1 kapya biber",
+      "1 yemek kaşığı zeytinyağı",
+      "Kimyon, kekik, tuz ve karabiber",
+      "Servis için maydanoz"
+    ],
+    "steps": [
+      "Ana malzemeyi baharat, soğan ve zeytinyağıyla harmanlayın.",
+      "Döküm tavayı veya ızgarayı yüksek ateşte iyice ısıtın.",
+      "Porsiyonları çevirerek dışı kızarıp içi pişene kadar 12–15 dakika pişirin.",
+      "Maydanoz, sumaklı soğan ve lavaşla sıcak servis edin."
+    ],
+    "image": "assets/photos/home-kofte.webp"
+  },
+  {
+    "id": 144,
+    "slug": "inegol-koftesi",
+    "name": "İnegöl Köftesi",
+    "category": "Kebap & Izgara",
+    "mainIngredient": "dana kıyma",
+    "time": 41,
+    "calories": 588,
+    "protein": 38,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Dana kıyma ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g dana kıyma",
+      "1 küçük soğan",
+      "1 kapya biber",
+      "1 yemek kaşığı zeytinyağı",
+      "Kimyon, kekik, tuz ve karabiber",
+      "Servis için maydanoz"
+    ],
+    "steps": [
+      "Ana malzemeyi baharat, soğan ve zeytinyağıyla harmanlayın.",
+      "Döküm tavayı veya ızgarayı yüksek ateşte iyice ısıtın.",
+      "Porsiyonları çevirerek dışı kızarıp içi pişene kadar 12–15 dakika pişirin.",
+      "Maydanoz, sumaklı soğan ve lavaşla sıcak servis edin."
+    ],
+    "image": "assets/photos/home-kofte.webp"
+  },
+  {
+    "id": 145,
+    "slug": "izgara-pirzola",
+    "name": "Izgara Pirzola",
+    "category": "Kebap & Izgara",
+    "mainIngredient": "kuzu pirzola",
+    "time": 32,
+    "calories": 610,
+    "protein": 32,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Kuzu pirzola ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g kuzu pirzola",
+      "1 küçük soğan",
+      "1 kapya biber",
+      "1 yemek kaşığı zeytinyağı",
+      "Kimyon, kekik, tuz ve karabiber",
+      "Servis için maydanoz"
+    ],
+    "steps": [
+      "Ana malzemeyi baharat, soğan ve zeytinyağıyla harmanlayın.",
+      "Döküm tavayı veya ızgarayı yüksek ateşte iyice ısıtın.",
+      "Porsiyonları çevirerek dışı kızarıp içi pişene kadar 12–15 dakika pişirin.",
+      "Maydanoz, sumaklı soğan ve lavaşla sıcak servis edin."
+    ],
+    "image": "assets/photos/kebab.webp"
+  },
+  {
+    "id": 146,
+    "slug": "yogurtlu-kebap",
+    "name": "Yoğurtlu Kebap",
+    "category": "Kebap & Izgara",
+    "mainIngredient": "köfte ve yoğurt",
+    "time": 35,
+    "calories": 632,
+    "protein": 34,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Köfte ve yoğurt ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g köfte ve yoğurt",
+      "1 küçük soğan",
+      "1 kapya biber",
+      "1 yemek kaşığı zeytinyağı",
+      "Kimyon, kekik, tuz ve karabiber",
+      "Servis için maydanoz"
+    ],
+    "steps": [
+      "Ana malzemeyi baharat, soğan ve zeytinyağıyla harmanlayın.",
+      "Döküm tavayı veya ızgarayı yüksek ateşte iyice ısıtın.",
+      "Porsiyonları çevirerek dışı kızarıp içi pişene kadar 12–15 dakika pişirin.",
+      "Maydanoz, sumaklı soğan ve lavaşla sıcak servis edin."
+    ],
+    "image": "assets/photos/home-kofte.webp"
+  },
+  {
+    "id": 147,
+    "slug": "domates-kebabi",
+    "name": "Domates Kebabı",
+    "category": "Kebap & Izgara",
+    "mainIngredient": "kıyma ve domates",
+    "time": 38,
+    "calories": 654,
+    "protein": 36,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Kıyma ve domates ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g kıyma ve domates",
+      "1 küçük soğan",
+      "1 kapya biber",
+      "1 yemek kaşığı zeytinyağı",
+      "Kimyon, kekik, tuz ve karabiber",
+      "Servis için maydanoz"
+    ],
+    "steps": [
+      "Ana malzemeyi baharat, soğan ve zeytinyağıyla harmanlayın.",
+      "Döküm tavayı veya ızgarayı yüksek ateşte iyice ısıtın.",
+      "Porsiyonları çevirerek dışı kızarıp içi pişene kadar 12–15 dakika pişirin.",
+      "Maydanoz, sumaklı soğan ve lavaşla sıcak servis edin."
+    ],
+    "image": "assets/photos/kebab.webp"
+  },
+  {
+    "id": 148,
+    "slug": "su-boregi",
+    "name": "Su Böreği",
+    "category": "Börek & Hamur İşi",
+    "mainIngredient": "yufka ve beyaz peynir",
+    "time": 27,
+    "calories": 476,
+    "protein": 18,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Yufka ve beyaz peynir ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "400 g yufka ve beyaz peynir",
+      "3 adet hazır yufka veya lavaş",
+      "1 yumurta",
+      "3 yemek kaşığı yoğurt",
+      "2 yemek kaşığı zeytinyağı",
+      "Susam veya çörek otu"
+    ],
+    "steps": [
+      "Fırını 200°C’ye ısıtın ve iç harcı hazırlayın.",
+      "Yufkayı soslayıp iç harcı eşit biçimde yayın.",
+      "Şekil verip yağlı kağıt serili tepsiye alın.",
+      "Üzeri kızarana kadar 18–22 dakika pişirip sıcak servis edin."
+    ],
+    "image": "assets/photos/hero-pide.webp"
+  },
+  {
+    "id": 149,
+    "slug": "sigara-boregi",
+    "name": "Sigara Böreği",
+    "category": "Börek & Hamur İşi",
+    "mainIngredient": "yufka ve peynir",
+    "time": 33,
+    "calories": 498,
+    "protein": 20,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Yufka ve peynir ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "400 g yufka ve peynir",
+      "3 adet hazır yufka veya lavaş",
+      "1 yumurta",
+      "3 yemek kaşığı yoğurt",
+      "2 yemek kaşığı zeytinyağı",
+      "Susam veya çörek otu"
+    ],
+    "steps": [
+      "Fırını 200°C’ye ısıtın ve iç harcı hazırlayın.",
+      "Yufkayı soslayıp iç harcı eşit biçimde yayın.",
+      "Şekil verip yağlı kağıt serili tepsiye alın.",
+      "Üzeri kızarana kadar 18–22 dakika pişirip sıcak servis edin."
+    ],
+    "image": "assets/photos/pide.webp"
+  },
+  {
+    "id": 150,
+    "slug": "pacanga-boregi",
+    "name": "Paçanga Böreği",
+    "category": "Börek & Hamur İşi",
+    "mainIngredient": "pastırma ve kaşar",
+    "time": 36,
+    "calories": 520,
+    "protein": 22,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Pastırma ve kaşar ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "400 g pastırma ve kaşar",
+      "3 adet hazır yufka veya lavaş",
+      "1 yumurta",
+      "3 yemek kaşığı yoğurt",
+      "2 yemek kaşığı zeytinyağı",
+      "Susam veya çörek otu"
+    ],
+    "steps": [
+      "Fırını 200°C’ye ısıtın ve iç harcı hazırlayın.",
+      "Yufkayı soslayıp iç harcı eşit biçimde yayın.",
+      "Şekil verip yağlı kağıt serili tepsiye alın.",
+      "Üzeri kızarana kadar 18–22 dakika pişirip sıcak servis edin."
+    ],
+    "image": "assets/photos/pide.webp"
+  },
+  {
+    "id": 151,
+    "slug": "gul-boregi",
+    "name": "Gül Böreği",
+    "category": "Börek & Hamur İşi",
+    "mainIngredient": "yufka ve ıspanak",
+    "time": 39,
+    "calories": 542,
+    "protein": 24,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Yufka ve ıspanak ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "400 g yufka ve ıspanak",
+      "3 adet hazır yufka veya lavaş",
+      "1 yumurta",
+      "3 yemek kaşığı yoğurt",
+      "2 yemek kaşığı zeytinyağı",
+      "Susam veya çörek otu"
+    ],
+    "steps": [
+      "Fırını 200°C’ye ısıtın ve iç harcı hazırlayın.",
+      "Yufkayı soslayıp iç harcı eşit biçimde yayın.",
+      "Şekil verip yağlı kağıt serili tepsiye alın.",
+      "Üzeri kızarana kadar 18–22 dakika pişirip sıcak servis edin."
+    ],
+    "image": "assets/photos/hero-pide.webp"
+  },
+  {
+    "id": 152,
+    "slug": "kol-boregi",
+    "name": "Kol Böreği",
+    "category": "Börek & Hamur İşi",
+    "mainIngredient": "yufka ve kıyma",
+    "time": 30,
+    "calories": 564,
+    "protein": 18,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Yufka ve kıyma ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "400 g yufka ve kıyma",
+      "3 adet hazır yufka veya lavaş",
+      "1 yumurta",
+      "3 yemek kaşığı yoğurt",
+      "2 yemek kaşığı zeytinyağı",
+      "Susam veya çörek otu"
+    ],
+    "steps": [
+      "Fırını 200°C’ye ısıtın ve iç harcı hazırlayın.",
+      "Yufkayı soslayıp iç harcı eşit biçimde yayın.",
+      "Şekil verip yağlı kağıt serili tepsiye alın.",
+      "Üzeri kızarana kadar 18–22 dakika pişirip sıcak servis edin."
+    ],
+    "image": "assets/photos/hero-pide.webp"
+  },
+  {
+    "id": 153,
+    "slug": "talas-boregi",
+    "name": "Talaş Böreği",
+    "category": "Börek & Hamur İşi",
+    "mainIngredient": "milföy ve tavuk",
+    "time": 30,
+    "calories": 476,
+    "protein": 20,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Milföy ve tavuk ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "400 g milföy ve tavuk",
+      "3 adet hazır yufka veya lavaş",
+      "1 yumurta",
+      "3 yemek kaşığı yoğurt",
+      "2 yemek kaşığı zeytinyağı",
+      "Susam veya çörek otu"
+    ],
+    "steps": [
+      "Fırını 200°C’ye ısıtın ve iç harcı hazırlayın.",
+      "Yufkayı soslayıp iç harcı eşit biçimde yayın.",
+      "Şekil verip yağlı kağıt serili tepsiye alın.",
+      "Üzeri kızarana kadar 18–22 dakika pişirip sıcak servis edin."
+    ],
+    "image": "assets/photos/hero-pide.webp"
+  },
+  {
+    "id": 154,
+    "slug": "ci-borek",
+    "name": "Çi Börek",
+    "category": "Börek & Hamur İşi",
+    "mainIngredient": "kıyma ve hamur",
+    "time": 36,
+    "calories": 498,
+    "protein": 22,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Kıyma ve hamur ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "400 g kıyma ve hamur",
+      "3 adet hazır yufka veya lavaş",
+      "1 yumurta",
+      "3 yemek kaşığı yoğurt",
+      "2 yemek kaşığı zeytinyağı",
+      "Susam veya çörek otu"
+    ],
+    "steps": [
+      "Fırını 200°C’ye ısıtın ve iç harcı hazırlayın.",
+      "Yufkayı soslayıp iç harcı eşit biçimde yayın.",
+      "Şekil verip yağlı kağıt serili tepsiye alın.",
+      "Üzeri kızarana kadar 18–22 dakika pişirip sıcak servis edin."
+    ],
+    "image": "assets/photos/hero-pide.webp"
+  },
+  {
+    "id": 155,
+    "slug": "gozleme",
+    "name": "Gözleme",
+    "category": "Börek & Hamur İşi",
+    "mainIngredient": "yufka ve peynir",
+    "time": 39,
+    "calories": 520,
+    "protein": 24,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Yufka ve peynir ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "400 g yufka ve peynir",
+      "3 adet hazır yufka veya lavaş",
+      "1 yumurta",
+      "3 yemek kaşığı yoğurt",
+      "2 yemek kaşığı zeytinyağı",
+      "Susam veya çörek otu"
+    ],
+    "steps": [
+      "Fırını 200°C’ye ısıtın ve iç harcı hazırlayın.",
+      "Yufkayı soslayıp iç harcı eşit biçimde yayın.",
+      "Şekil verip yağlı kağıt serili tepsiye alın.",
+      "Üzeri kızarana kadar 18–22 dakika pişirip sıcak servis edin."
+    ],
+    "image": "assets/photos/hero-pide.webp"
+  },
+  {
+    "id": 156,
+    "slug": "bazlama-tostu",
+    "name": "Bazlama Tostu",
+    "category": "Börek & Hamur İşi",
+    "mainIngredient": "bazlama ve kaşar",
+    "time": 30,
+    "calories": 542,
+    "protein": 18,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Bazlama ve kaşar ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "400 g bazlama ve kaşar",
+      "3 adet hazır yufka veya lavaş",
+      "1 yumurta",
+      "3 yemek kaşığı yoğurt",
+      "2 yemek kaşığı zeytinyağı",
+      "Susam veya çörek otu"
+    ],
+    "steps": [
+      "Fırını 200°C’ye ısıtın ve iç harcı hazırlayın.",
+      "Yufkayı soslayıp iç harcı eşit biçimde yayın.",
+      "Şekil verip yağlı kağıt serili tepsiye alın.",
+      "Üzeri kızarana kadar 18–22 dakika pişirip sıcak servis edin."
+    ],
+    "image": "assets/photos/pide.webp"
+  },
+  {
+    "id": 157,
+    "slug": "kasarli-sucuklu-pide",
+    "name": "Kaşarlı Sucuklu Pide",
+    "category": "Börek & Hamur İşi",
+    "mainIngredient": "sucuk ve kaşar",
+    "time": 33,
+    "calories": 564,
+    "protein": 20,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Sucuk ve kaşar ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "400 g sucuk ve kaşar",
+      "3 adet hazır yufka veya lavaş",
+      "1 yumurta",
+      "3 yemek kaşığı yoğurt",
+      "2 yemek kaşığı zeytinyağı",
+      "Susam veya çörek otu"
+    ],
+    "steps": [
+      "Fırını 200°C’ye ısıtın ve iç harcı hazırlayın.",
+      "Yufkayı soslayıp iç harcı eşit biçimde yayın.",
+      "Şekil verip yağlı kağıt serili tepsiye alın.",
+      "Üzeri kızarana kadar 18–22 dakika pişirip sıcak servis edin."
+    ],
+    "image": "assets/photos/pide.webp"
+  },
+  {
+    "id": 158,
+    "slug": "kiymali-kapali-pide",
+    "name": "Kıymalı Kapalı Pide",
+    "category": "Börek & Hamur İşi",
+    "mainIngredient": "kıyma ve pide hamuru",
+    "time": 33,
+    "calories": 476,
+    "protein": 22,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Kıyma ve pide hamuru ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "400 g kıyma ve pide hamuru",
+      "3 adet hazır yufka veya lavaş",
+      "1 yumurta",
+      "3 yemek kaşığı yoğurt",
+      "2 yemek kaşığı zeytinyağı",
+      "Susam veya çörek otu"
+    ],
+    "steps": [
+      "Fırını 200°C’ye ısıtın ve iç harcı hazırlayın.",
+      "Yufkayı soslayıp iç harcı eşit biçimde yayın.",
+      "Şekil verip yağlı kağıt serili tepsiye alın.",
+      "Üzeri kızarana kadar 18–22 dakika pişirip sıcak servis edin."
+    ],
+    "image": "assets/photos/pide.webp"
+  },
+  {
+    "id": 159,
+    "slug": "karadeniz-yaglisi",
+    "name": "Karadeniz Yağlısı",
+    "category": "Börek & Hamur İşi",
+    "mainIngredient": "peynir ve yumurta",
+    "time": 39,
+    "calories": 498,
+    "protein": 24,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Peynir ve yumurta ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "400 g peynir ve yumurta",
+      "3 adet hazır yufka veya lavaş",
+      "1 yumurta",
+      "3 yemek kaşığı yoğurt",
+      "2 yemek kaşığı zeytinyağı",
+      "Susam veya çörek otu"
+    ],
+    "steps": [
+      "Fırını 200°C’ye ısıtın ve iç harcı hazırlayın.",
+      "Yufkayı soslayıp iç harcı eşit biçimde yayın.",
+      "Şekil verip yağlı kağıt serili tepsiye alın.",
+      "Üzeri kızarana kadar 18–22 dakika pişirip sıcak servis edin."
+    ],
+    "image": "assets/photos/pide.webp"
+  },
+  {
+    "id": 160,
+    "slug": "kayseri-yaglamasi",
+    "name": "Kayseri Yağlaması",
+    "category": "Börek & Hamur İşi",
+    "mainIngredient": "lavaş ve kıyma",
+    "time": 30,
+    "calories": 520,
+    "protein": 18,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Lavaş ve kıyma ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "400 g lavaş ve kıyma",
+      "3 adet hazır yufka veya lavaş",
+      "1 yumurta",
+      "3 yemek kaşığı yoğurt",
+      "2 yemek kaşığı zeytinyağı",
+      "Susam veya çörek otu"
+    ],
+    "steps": [
+      "Fırını 200°C’ye ısıtın ve iç harcı hazırlayın.",
+      "Yufkayı soslayıp iç harcı eşit biçimde yayın.",
+      "Şekil verip yağlı kağıt serili tepsiye alın.",
+      "Üzeri kızarana kadar 18–22 dakika pişirip sıcak servis edin."
+    ],
+    "image": "assets/photos/hero-pide.webp"
+  },
+  {
+    "id": 161,
+    "slug": "pratik-lahmacun",
+    "name": "Pratik Lahmacun",
+    "category": "Börek & Hamur İşi",
+    "mainIngredient": "kıyma ve lavaş",
+    "time": 33,
+    "calories": 542,
+    "protein": 20,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Kıyma ve lavaş ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "400 g kıyma ve lavaş",
+      "3 adet hazır yufka veya lavaş",
+      "1 yumurta",
+      "3 yemek kaşığı yoğurt",
+      "2 yemek kaşığı zeytinyağı",
+      "Susam veya çörek otu"
+    ],
+    "steps": [
+      "Fırını 200°C’ye ısıtın ve iç harcı hazırlayın.",
+      "Yufkayı soslayıp iç harcı eşit biçimde yayın.",
+      "Şekil verip yağlı kağıt serili tepsiye alın.",
+      "Üzeri kızarana kadar 18–22 dakika pişirip sıcak servis edin."
+    ],
+    "image": "assets/photos/pide.webp"
+  },
+  {
+    "id": 162,
+    "slug": "ispanakli-tepsi-boregi",
+    "name": "Ispanaklı Tepsi Böreği",
+    "category": "Börek & Hamur İşi",
+    "mainIngredient": "ıspanak ve yufka",
+    "time": 36,
+    "calories": 564,
+    "protein": 22,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Ispanak ve yufka ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "400 g ıspanak ve yufka",
+      "3 adet hazır yufka veya lavaş",
+      "1 yumurta",
+      "3 yemek kaşığı yoğurt",
+      "2 yemek kaşığı zeytinyağı",
+      "Susam veya çörek otu"
+    ],
+    "steps": [
+      "Fırını 200°C’ye ısıtın ve iç harcı hazırlayın.",
+      "Yufkayı soslayıp iç harcı eşit biçimde yayın.",
+      "Şekil verip yağlı kağıt serili tepsiye alın.",
+      "Üzeri kızarana kadar 18–22 dakika pişirip sıcak servis edin."
+    ],
+    "image": "assets/photos/hero-pide.webp"
+  },
+  {
+    "id": 163,
+    "slug": "imam-bayildi",
+    "name": "İmam Bayıldı",
+    "category": "Zeytinyağlı & Sebze",
+    "mainIngredient": "patlıcan ve soğan",
+    "time": 27,
+    "calories": 346,
+    "protein": 12,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Patlıcan ve soğan ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g patlıcan ve soğan",
+      "1 küçük soğan",
+      "1 domates",
+      "2 yemek kaşığı zeytinyağı",
+      "Yarım limon",
+      "Dereotu veya maydanoz",
+      "Tuz ve karabiber"
+    ],
+    "steps": [
+      "Sebzeleri yıkayıp eşit büyüklükte hazırlayın.",
+      "Soğanı zeytinyağında kısa süre yumuşatıp ana malzemeyi ekleyin.",
+      "Domates ve az sıcak suyla kapağı kapalı olarak pişirin.",
+      "Limon ve taze otlarla ılık ya da soğuk servis edin."
+    ],
+    "image": "assets/photos/veg-artichoke.webp"
+  },
+  {
+    "id": 164,
+    "slug": "zeytinyagli-enginar",
+    "name": "Zeytinyağlı Enginar",
+    "category": "Zeytinyağlı & Sebze",
+    "mainIngredient": "enginar ve bezelye",
+    "time": 33,
+    "calories": 368,
+    "protein": 14,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Enginar ve bezelye ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g enginar ve bezelye",
+      "1 küçük soğan",
+      "1 domates",
+      "2 yemek kaşığı zeytinyağı",
+      "Yarım limon",
+      "Dereotu veya maydanoz",
+      "Tuz ve karabiber"
+    ],
+    "steps": [
+      "Sebzeleri yıkayıp eşit büyüklükte hazırlayın.",
+      "Soğanı zeytinyağında kısa süre yumuşatıp ana malzemeyi ekleyin.",
+      "Domates ve az sıcak suyla kapağı kapalı olarak pişirin.",
+      "Limon ve taze otlarla ılık ya da soğuk servis edin."
+    ],
+    "image": "assets/photos/veg-beans.webp"
+  },
+  {
+    "id": 165,
+    "slug": "zeytinyagli-pirasa",
+    "name": "Zeytinyağlı Pırasa",
+    "category": "Zeytinyağlı & Sebze",
+    "mainIngredient": "pırasa ve havuç",
+    "time": 36,
+    "calories": 390,
+    "protein": 16,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Pırasa ve havuç ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g pırasa ve havuç",
+      "1 küçük soğan",
+      "1 domates",
+      "2 yemek kaşığı zeytinyağı",
+      "Yarım limon",
+      "Dereotu veya maydanoz",
+      "Tuz ve karabiber"
+    ],
+    "steps": [
+      "Sebzeleri yıkayıp eşit büyüklükte hazırlayın.",
+      "Soğanı zeytinyağında kısa süre yumuşatıp ana malzemeyi ekleyin.",
+      "Domates ve az sıcak suyla kapağı kapalı olarak pişirin.",
+      "Limon ve taze otlarla ılık ya da soğuk servis edin."
+    ],
+    "image": "assets/photos/veg-eggplant.webp"
+  },
+  {
+    "id": 166,
+    "slug": "barbunya-pilaki",
+    "name": "Barbunya Pilaki",
+    "category": "Zeytinyağlı & Sebze",
+    "mainIngredient": "barbunya",
+    "time": 39,
+    "calories": 412,
+    "protein": 18,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Barbunya ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g barbunya",
+      "1 küçük soğan",
+      "1 domates",
+      "2 yemek kaşığı zeytinyağı",
+      "Yarım limon",
+      "Dereotu veya maydanoz",
+      "Tuz ve karabiber"
+    ],
+    "steps": [
+      "Sebzeleri yıkayıp eşit büyüklükte hazırlayın.",
+      "Soğanı zeytinyağında kısa süre yumuşatıp ana malzemeyi ekleyin.",
+      "Domates ve az sıcak suyla kapağı kapalı olarak pişirin.",
+      "Limon ve taze otlarla ılık ya da soğuk servis edin."
+    ],
+    "image": "assets/photos/vegetables.webp"
+  },
+  {
+    "id": 167,
+    "slug": "zeytinyagli-yaprak-sarma",
+    "name": "Zeytinyağlı Yaprak Sarma",
+    "category": "Zeytinyağlı & Sebze",
+    "mainIngredient": "asma yaprağı ve pirinç",
+    "time": 30,
+    "calories": 434,
+    "protein": 12,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Asma yaprağı ve pirinç ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g asma yaprağı ve pirinç",
+      "1 küçük soğan",
+      "1 domates",
+      "2 yemek kaşığı zeytinyağı",
+      "Yarım limon",
+      "Dereotu veya maydanoz",
+      "Tuz ve karabiber"
+    ],
+    "steps": [
+      "Sebzeleri yıkayıp eşit büyüklükte hazırlayın.",
+      "Soğanı zeytinyağında kısa süre yumuşatıp ana malzemeyi ekleyin.",
+      "Domates ve az sıcak suyla kapağı kapalı olarak pişirin.",
+      "Limon ve taze otlarla ılık ya da soğuk servis edin."
+    ],
+    "image": "assets/photos/veg-eggplant.webp"
+  },
+  {
+    "id": 168,
+    "slug": "biber-dolmasi",
+    "name": "Biber Dolması",
+    "category": "Zeytinyağlı & Sebze",
+    "mainIngredient": "dolmalık biber ve pirinç",
+    "time": 30,
+    "calories": 346,
+    "protein": 14,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Dolmalık biber ve pirinç ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g dolmalık biber ve pirinç",
+      "1 küçük soğan",
+      "1 domates",
+      "2 yemek kaşığı zeytinyağı",
+      "Yarım limon",
+      "Dereotu veya maydanoz",
+      "Tuz ve karabiber"
+    ],
+    "steps": [
+      "Sebzeleri yıkayıp eşit büyüklükte hazırlayın.",
+      "Soğanı zeytinyağında kısa süre yumuşatıp ana malzemeyi ekleyin.",
+      "Domates ve az sıcak suyla kapağı kapalı olarak pişirin.",
+      "Limon ve taze otlarla ılık ya da soğuk servis edin."
+    ],
+    "image": "assets/photos/veg-artichoke.webp"
+  },
+  {
+    "id": 169,
+    "slug": "kabak-dolmasi",
+    "name": "Kabak Dolması",
+    "category": "Zeytinyağlı & Sebze",
+    "mainIngredient": "kabak ve bulgur",
+    "time": 36,
+    "calories": 368,
+    "protein": 16,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Kabak ve bulgur ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g kabak ve bulgur",
+      "1 küçük soğan",
+      "1 domates",
+      "2 yemek kaşığı zeytinyağı",
+      "Yarım limon",
+      "Dereotu veya maydanoz",
+      "Tuz ve karabiber"
+    ],
+    "steps": [
+      "Sebzeleri yıkayıp eşit büyüklükte hazırlayın.",
+      "Soğanı zeytinyağında kısa süre yumuşatıp ana malzemeyi ekleyin.",
+      "Domates ve az sıcak suyla kapağı kapalı olarak pişirin.",
+      "Limon ve taze otlarla ılık ya da soğuk servis edin."
+    ],
+    "image": "assets/photos/veg-beans.webp"
+  },
+  {
+    "id": 170,
+    "slug": "etli-lahana-sarmasi",
+    "name": "Etli Lahana Sarması",
+    "category": "Zeytinyağlı & Sebze",
+    "mainIngredient": "lahana ve kıyma",
+    "time": 39,
+    "calories": 390,
+    "protein": 18,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Lahana ve kıyma ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g lahana ve kıyma",
+      "1 küçük soğan",
+      "1 domates",
+      "2 yemek kaşığı zeytinyağı",
+      "Yarım limon",
+      "Dereotu veya maydanoz",
+      "Tuz ve karabiber"
+    ],
+    "steps": [
+      "Sebzeleri yıkayıp eşit büyüklükte hazırlayın.",
+      "Soğanı zeytinyağında kısa süre yumuşatıp ana malzemeyi ekleyin.",
+      "Domates ve az sıcak suyla kapağı kapalı olarak pişirin.",
+      "Limon ve taze otlarla ılık ya da soğuk servis edin."
+    ],
+    "image": "assets/photos/veg-beans.webp"
+  },
+  {
+    "id": 171,
+    "slug": "semizotu-yemegi",
+    "name": "Semizotu Yemeği",
+    "category": "Zeytinyağlı & Sebze",
+    "mainIngredient": "semizotu ve bulgur",
+    "time": 30,
+    "calories": 412,
+    "protein": 12,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Semizotu ve bulgur ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g semizotu ve bulgur",
+      "1 küçük soğan",
+      "1 domates",
+      "2 yemek kaşığı zeytinyağı",
+      "Yarım limon",
+      "Dereotu veya maydanoz",
+      "Tuz ve karabiber"
+    ],
+    "steps": [
+      "Sebzeleri yıkayıp eşit büyüklükte hazırlayın.",
+      "Soğanı zeytinyağında kısa süre yumuşatıp ana malzemeyi ekleyin.",
+      "Domates ve az sıcak suyla kapağı kapalı olarak pişirin.",
+      "Limon ve taze otlarla ılık ya da soğuk servis edin."
+    ],
+    "image": "assets/photos/vegetables.webp"
+  },
+  {
+    "id": 172,
+    "slug": "pazi-kavurmasi",
+    "name": "Pazı Kavurması",
+    "category": "Zeytinyağlı & Sebze",
+    "mainIngredient": "pazı ve soğan",
+    "time": 33,
+    "calories": 434,
+    "protein": 14,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Pazı ve soğan ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g pazı ve soğan",
+      "1 küçük soğan",
+      "1 domates",
+      "2 yemek kaşığı zeytinyağı",
+      "Yarım limon",
+      "Dereotu veya maydanoz",
+      "Tuz ve karabiber"
+    ],
+    "steps": [
+      "Sebzeleri yıkayıp eşit büyüklükte hazırlayın.",
+      "Soğanı zeytinyağında kısa süre yumuşatıp ana malzemeyi ekleyin.",
+      "Domates ve az sıcak suyla kapağı kapalı olarak pişirin.",
+      "Limon ve taze otlarla ılık ya da soğuk servis edin."
+    ],
+    "image": "assets/photos/vegetables.webp"
+  },
+  {
+    "id": 173,
+    "slug": "saksuka",
+    "name": "Şakşuka",
+    "category": "Zeytinyağlı & Sebze",
+    "mainIngredient": "patlıcan ve biber",
+    "time": 33,
+    "calories": 346,
+    "protein": 16,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Patlıcan ve biber ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g patlıcan ve biber",
+      "1 küçük soğan",
+      "1 domates",
+      "2 yemek kaşığı zeytinyağı",
+      "Yarım limon",
+      "Dereotu veya maydanoz",
+      "Tuz ve karabiber"
+    ],
+    "steps": [
+      "Sebzeleri yıkayıp eşit büyüklükte hazırlayın.",
+      "Soğanı zeytinyağında kısa süre yumuşatıp ana malzemeyi ekleyin.",
+      "Domates ve az sıcak suyla kapağı kapalı olarak pişirin.",
+      "Limon ve taze otlarla ılık ya da soğuk servis edin."
+    ],
+    "image": "assets/photos/veg-artichoke.webp"
+  },
+  {
+    "id": 174,
+    "slug": "firinda-mucver",
+    "name": "Fırında Mücver",
+    "category": "Zeytinyağlı & Sebze",
+    "mainIngredient": "kabak ve dereotu",
+    "time": 39,
+    "calories": 368,
+    "protein": 18,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Kabak ve dereotu ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g kabak ve dereotu",
+      "1 küçük soğan",
+      "1 domates",
+      "2 yemek kaşığı zeytinyağı",
+      "Yarım limon",
+      "Dereotu veya maydanoz",
+      "Tuz ve karabiber"
+    ],
+    "steps": [
+      "Sebzeleri yıkayıp eşit büyüklükte hazırlayın.",
+      "Soğanı zeytinyağında kısa süre yumuşatıp ana malzemeyi ekleyin.",
+      "Domates ve az sıcak suyla kapağı kapalı olarak pişirin.",
+      "Limon ve taze otlarla ılık ya da soğuk servis edin."
+    ],
+    "image": "assets/photos/veg-eggplant.webp"
+  },
+  {
+    "id": 175,
+    "slug": "koz-patlican-salatasi",
+    "name": "Köz Patlıcan Salatası",
+    "category": "Zeytinyağlı & Sebze",
+    "mainIngredient": "köz patlıcan",
+    "time": 30,
+    "calories": 390,
+    "protein": 12,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Köz patlıcan ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g köz patlıcan",
+      "1 küçük soğan",
+      "1 domates",
+      "2 yemek kaşığı zeytinyağı",
+      "Yarım limon",
+      "Dereotu veya maydanoz",
+      "Tuz ve karabiber"
+    ],
+    "steps": [
+      "Sebzeleri yıkayıp eşit büyüklükte hazırlayın.",
+      "Soğanı zeytinyağında kısa süre yumuşatıp ana malzemeyi ekleyin.",
+      "Domates ve az sıcak suyla kapağı kapalı olarak pişirin.",
+      "Limon ve taze otlarla ılık ya da soğuk servis edin."
+    ],
+    "image": "assets/photos/veg-zucchini.webp"
+  },
+  {
+    "id": 176,
+    "slug": "nohutlu-ispanak",
+    "name": "Nohutlu Ispanak",
+    "category": "Zeytinyağlı & Sebze",
+    "mainIngredient": "ıspanak ve nohut",
+    "time": 33,
+    "calories": 412,
+    "protein": 14,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Ispanak ve nohut ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g ıspanak ve nohut",
+      "1 küçük soğan",
+      "1 domates",
+      "2 yemek kaşığı zeytinyağı",
+      "Yarım limon",
+      "Dereotu veya maydanoz",
+      "Tuz ve karabiber"
+    ],
+    "steps": [
+      "Sebzeleri yıkayıp eşit büyüklükte hazırlayın.",
+      "Soğanı zeytinyağında kısa süre yumuşatıp ana malzemeyi ekleyin.",
+      "Domates ve az sıcak suyla kapağı kapalı olarak pişirin.",
+      "Limon ve taze otlarla ılık ya da soğuk servis edin."
+    ],
+    "image": "assets/photos/veg-eggplant.webp"
+  },
+  {
+    "id": 177,
+    "slug": "mercimekli-kabak-yemegi",
+    "name": "Mercimekli Kabak Yemeği",
+    "category": "Zeytinyağlı & Sebze",
+    "mainIngredient": "kabak ve yeşil mercimek",
+    "time": 36,
+    "calories": 434,
+    "protein": 16,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Kabak ve yeşil mercimek ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g kabak ve yeşil mercimek",
+      "1 küçük soğan",
+      "1 domates",
+      "2 yemek kaşığı zeytinyağı",
+      "Yarım limon",
+      "Dereotu veya maydanoz",
+      "Tuz ve karabiber"
+    ],
+    "steps": [
+      "Sebzeleri yıkayıp eşit büyüklükte hazırlayın.",
+      "Soğanı zeytinyağında kısa süre yumuşatıp ana malzemeyi ekleyin.",
+      "Domates ve az sıcak suyla kapağı kapalı olarak pişirin.",
+      "Limon ve taze otlarla ılık ya da soğuk servis edin."
+    ],
+    "image": "assets/photos/veg-eggplant.webp"
+  },
+  {
+    "id": 178,
+    "slug": "zeytinyagli-kereviz",
+    "name": "Zeytinyağlı Kereviz",
+    "category": "Zeytinyağlı & Sebze",
+    "mainIngredient": "kereviz ve portakal",
+    "time": 36,
+    "calories": 346,
+    "protein": 18,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Kereviz ve portakal ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "500 g kereviz ve portakal",
+      "1 küçük soğan",
+      "1 domates",
+      "2 yemek kaşığı zeytinyağı",
+      "Yarım limon",
+      "Dereotu veya maydanoz",
+      "Tuz ve karabiber"
+    ],
+    "steps": [
+      "Sebzeleri yıkayıp eşit büyüklükte hazırlayın.",
+      "Soğanı zeytinyağında kısa süre yumuşatıp ana malzemeyi ekleyin.",
+      "Domates ve az sıcak suyla kapağı kapalı olarak pişirin.",
+      "Limon ve taze otlarla ılık ya da soğuk servis edin."
+    ],
+    "image": "assets/photos/vegetables.webp"
+  },
+  {
+    "id": 179,
+    "slug": "tarhana-corbasi",
+    "name": "Tarhana Çorbası",
+    "category": "Çorba",
+    "mainIngredient": "ev tarhanası",
+    "time": 21,
+    "calories": 236,
+    "protein": 10,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Ev tarhanası ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "250 g ev tarhanası",
+      "1 küçük soğan",
+      "1 yemek kaşığı zeytinyağı",
+      "1 litre sıcak su veya tavuk suyu",
+      "1 tatlı kaşığı kuru nane",
+      "Tuz ve karabiber"
+    ],
+    "steps": [
+      "Soğanı zeytinyağında yumuşatın.",
+      "Ana malzemeyi ekleyip 2 dakika karıştırın.",
+      "Sıcak suyu ekleyerek malzeme yumuşayana kadar kaynatın.",
+      "Kıvamını ayarlayıp nane ve limonla servis edin."
+    ],
+    "image": "assets/photos/soups.webp"
+  },
+  {
+    "id": 180,
+    "slug": "dugun-corbasi",
+    "name": "Düğün Çorbası",
+    "category": "Çorba",
+    "mainIngredient": "dana eti ve yoğurt",
+    "time": 27,
+    "calories": 258,
+    "protein": 12,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Dana eti ve yoğurt ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "250 g dana eti ve yoğurt",
+      "1 küçük soğan",
+      "1 yemek kaşığı zeytinyağı",
+      "1 litre sıcak su veya tavuk suyu",
+      "1 tatlı kaşığı kuru nane",
+      "Tuz ve karabiber"
+    ],
+    "steps": [
+      "Soğanı zeytinyağında yumuşatın.",
+      "Ana malzemeyi ekleyip 2 dakika karıştırın.",
+      "Sıcak suyu ekleyerek malzeme yumuşayana kadar kaynatın.",
+      "Kıvamını ayarlayıp nane ve limonla servis edin."
+    ],
+    "image": "assets/photos/soup-ezogelin.webp"
+  },
+  {
+    "id": 181,
+    "slug": "tavuk-suyu-corba",
+    "name": "Tavuk Suyu Çorba",
+    "category": "Çorba",
+    "mainIngredient": "tavuk ve şehriye",
+    "time": 30,
+    "calories": 280,
+    "protein": 14,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Tavuk ve şehriye ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "250 g tavuk ve şehriye",
+      "1 küçük soğan",
+      "1 yemek kaşığı zeytinyağı",
+      "1 litre sıcak su veya tavuk suyu",
+      "1 tatlı kaşığı kuru nane",
+      "Tuz ve karabiber"
+    ],
+    "steps": [
+      "Soğanı zeytinyağında yumuşatın.",
+      "Ana malzemeyi ekleyip 2 dakika karıştırın.",
+      "Sıcak suyu ekleyerek malzeme yumuşayana kadar kaynatın.",
+      "Kıvamını ayarlayıp nane ve limonla servis edin."
+    ],
+    "image": "assets/photos/soup-yayla.webp"
+  },
+  {
+    "id": 182,
+    "slug": "domatesli-bulgur-corbasi",
+    "name": "Domatesli Bulgur Çorbası",
+    "category": "Çorba",
+    "mainIngredient": "domates ve bulgur",
+    "time": 33,
+    "calories": 302,
+    "protein": 16,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Domates ve bulgur ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "250 g domates ve bulgur",
+      "1 küçük soğan",
+      "1 yemek kaşığı zeytinyağı",
+      "1 litre sıcak su veya tavuk suyu",
+      "1 tatlı kaşığı kuru nane",
+      "Tuz ve karabiber"
+    ],
+    "steps": [
+      "Soğanı zeytinyağında yumuşatın.",
+      "Ana malzemeyi ekleyip 2 dakika karıştırın.",
+      "Sıcak suyu ekleyerek malzeme yumuşayana kadar kaynatın.",
+      "Kıvamını ayarlayıp nane ve limonla servis edin."
+    ],
+    "image": "assets/photos/soup-ezogelin.webp"
+  },
+  {
+    "id": 183,
+    "slug": "eristeli-yesil-mercimek-corbasi",
+    "name": "Erişteli Yeşil Mercimek Çorbası",
+    "category": "Çorba",
+    "mainIngredient": "yeşil mercimek ve erişte",
+    "time": 24,
+    "calories": 324,
+    "protein": 10,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Yeşil mercimek ve erişte ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "250 g yeşil mercimek ve erişte",
+      "1 küçük soğan",
+      "1 yemek kaşığı zeytinyağı",
+      "1 litre sıcak su veya tavuk suyu",
+      "1 tatlı kaşığı kuru nane",
+      "Tuz ve karabiber"
+    ],
+    "steps": [
+      "Soğanı zeytinyağında yumuşatın.",
+      "Ana malzemeyi ekleyip 2 dakika karıştırın.",
+      "Sıcak suyu ekleyerek malzeme yumuşayana kadar kaynatın.",
+      "Kıvamını ayarlayıp nane ve limonla servis edin."
+    ],
+    "image": "assets/photos/soup-ezogelin.webp"
+  },
+  {
+    "id": 184,
+    "slug": "sebzeli-yogurt-corbasi",
+    "name": "Sebzeli Yoğurt Çorbası",
+    "category": "Çorba",
+    "mainIngredient": "yoğurt ve sebze",
+    "time": 24,
+    "calories": 236,
+    "protein": 12,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Yoğurt ve sebze ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "250 g yoğurt ve sebze",
+      "1 küçük soğan",
+      "1 yemek kaşığı zeytinyağı",
+      "1 litre sıcak su veya tavuk suyu",
+      "1 tatlı kaşığı kuru nane",
+      "Tuz ve karabiber"
+    ],
+    "steps": [
+      "Soğanı zeytinyağında yumuşatın.",
+      "Ana malzemeyi ekleyip 2 dakika karıştırın.",
+      "Sıcak suyu ekleyerek malzeme yumuşayana kadar kaynatın.",
+      "Kıvamını ayarlayıp nane ve limonla servis edin."
+    ],
+    "image": "assets/photos/soup-ezogelin.webp"
+  },
+  {
+    "id": 185,
+    "slug": "brokolili-mercimek-corbasi",
+    "name": "Brokolili Mercimek Çorbası",
+    "category": "Çorba",
+    "mainIngredient": "brokoli ve mercimek",
+    "time": 30,
+    "calories": 258,
+    "protein": 14,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Brokoli ve mercimek ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "250 g brokoli ve mercimek",
+      "1 küçük soğan",
+      "1 yemek kaşığı zeytinyağı",
+      "1 litre sıcak su veya tavuk suyu",
+      "1 tatlı kaşığı kuru nane",
+      "Tuz ve karabiber"
+    ],
+    "steps": [
+      "Soğanı zeytinyağında yumuşatın.",
+      "Ana malzemeyi ekleyip 2 dakika karıştırın.",
+      "Sıcak suyu ekleyerek malzeme yumuşayana kadar kaynatın.",
+      "Kıvamını ayarlayıp nane ve limonla servis edin."
+    ],
+    "image": "assets/photos/soups.webp"
+  },
+  {
+    "id": 186,
+    "slug": "koz-biber-corbasi",
+    "name": "Köz Biber Çorbası",
+    "category": "Çorba",
+    "mainIngredient": "kırmızı biber",
+    "time": 33,
+    "calories": 280,
+    "protein": 16,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Kırmızı biber ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "250 g kırmızı biber",
+      "1 küçük soğan",
+      "1 yemek kaşığı zeytinyağı",
+      "1 litre sıcak su veya tavuk suyu",
+      "1 tatlı kaşığı kuru nane",
+      "Tuz ve karabiber"
+    ],
+    "steps": [
+      "Soğanı zeytinyağında yumuşatın.",
+      "Ana malzemeyi ekleyip 2 dakika karıştırın.",
+      "Sıcak suyu ekleyerek malzeme yumuşayana kadar kaynatın.",
+      "Kıvamını ayarlayıp nane ve limonla servis edin."
+    ],
+    "image": "assets/photos/soup-yayla.webp"
+  },
+  {
+    "id": 187,
+    "slug": "mantar-corbasi",
+    "name": "Mantar Çorbası",
+    "category": "Çorba",
+    "mainIngredient": "mantar ve süt",
+    "time": 24,
+    "calories": 302,
+    "protein": 10,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Mantar ve süt ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "250 g mantar ve süt",
+      "1 küçük soğan",
+      "1 yemek kaşığı zeytinyağı",
+      "1 litre sıcak su veya tavuk suyu",
+      "1 tatlı kaşığı kuru nane",
+      "Tuz ve karabiber"
+    ],
+    "steps": [
+      "Soğanı zeytinyağında yumuşatın.",
+      "Ana malzemeyi ekleyip 2 dakika karıştırın.",
+      "Sıcak suyu ekleyerek malzeme yumuşayana kadar kaynatın.",
+      "Kıvamını ayarlayıp nane ve limonla servis edin."
+    ],
+    "image": "assets/photos/soup-yayla.webp"
+  },
+  {
+    "id": 188,
+    "slug": "anadolu-usulu-toyga-corbasi",
+    "name": "Anadolu Usulü Toyga Çorbası",
+    "category": "Çorba",
+    "mainIngredient": "yoğurt ve buğday",
+    "time": 27,
+    "calories": 324,
+    "protein": 12,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Yoğurt ve buğday ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "250 g yoğurt ve buğday",
+      "1 küçük soğan",
+      "1 yemek kaşığı zeytinyağı",
+      "1 litre sıcak su veya tavuk suyu",
+      "1 tatlı kaşığı kuru nane",
+      "Tuz ve karabiber"
+    ],
+    "steps": [
+      "Soğanı zeytinyağında yumuşatın.",
+      "Ana malzemeyi ekleyip 2 dakika karıştırın.",
+      "Sıcak suyu ekleyerek malzeme yumuşayana kadar kaynatın.",
+      "Kıvamını ayarlayıp nane ve limonla servis edin."
+    ],
+    "image": "assets/photos/soup-ezogelin.webp"
+  },
+  {
+    "id": 189,
+    "slug": "menemen",
+    "name": "Menemen",
+    "category": "Kahvaltı & Atıştırmalık",
+    "mainIngredient": "yumurta ve domates",
+    "time": 17,
+    "calories": 316,
+    "protein": 16,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Yumurta ve domates ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "300 g yumurta ve domates",
+      "2 yumurta veya 1 kase yoğurt",
+      "1 yemek kaşığı zeytinyağı",
+      "Taze yeşillik",
+      "Pul biber, tuz ve karabiber"
+    ],
+    "steps": [
+      "Tüm malzemeleri tezgâhta hazırlayın.",
+      "Ana malzemeyi tavada ya da karıştırma kabında tarifin kıvamına getirin.",
+      "Baharat ve taze yeşillikleri ekleyin.",
+      "Tam buğday ekmeği ve domatesle bekletmeden servis edin."
+    ],
+    "image": "assets/photos/breakfast.webp"
+  },
+  {
+    "id": 190,
+    "slug": "sucuklu-yumurta",
+    "name": "Sucuklu Yumurta",
+    "category": "Kahvaltı & Atıştırmalık",
+    "mainIngredient": "sucuk ve yumurta",
+    "time": 23,
+    "calories": 338,
+    "protein": 18,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Sucuk ve yumurta ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "300 g sucuk ve yumurta",
+      "2 yumurta veya 1 kase yoğurt",
+      "1 yemek kaşığı zeytinyağı",
+      "Taze yeşillik",
+      "Pul biber, tuz ve karabiber"
+    ],
+    "steps": [
+      "Tüm malzemeleri tezgâhta hazırlayın.",
+      "Ana malzemeyi tavada ya da karıştırma kabında tarifin kıvamına getirin.",
+      "Baharat ve taze yeşillikleri ekleyin.",
+      "Tam buğday ekmeği ve domatesle bekletmeden servis edin."
+    ],
+    "image": "assets/photos/home-cacik.webp"
+  },
+  {
+    "id": 191,
+    "slug": "cilbir",
+    "name": "Çılbır",
+    "category": "Kahvaltı & Atıştırmalık",
+    "mainIngredient": "yumurta ve sarımsaklı yoğurt",
+    "time": 26,
+    "calories": 360,
+    "protein": 20,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Yumurta ve sarımsaklı yoğurt ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "300 g yumurta ve sarımsaklı yoğurt",
+      "2 yumurta veya 1 kase yoğurt",
+      "1 yemek kaşığı zeytinyağı",
+      "Taze yeşillik",
+      "Pul biber, tuz ve karabiber"
+    ],
+    "steps": [
+      "Tüm malzemeleri tezgâhta hazırlayın.",
+      "Ana malzemeyi tavada ya da karıştırma kabında tarifin kıvamına getirin.",
+      "Baharat ve taze yeşillikleri ekleyin.",
+      "Tam buğday ekmeği ve domatesle bekletmeden servis edin."
+    ],
+    "image": "assets/photos/breakfast.webp"
+  },
+  {
+    "id": 192,
+    "slug": "kasarli-omlet",
+    "name": "Kaşarlı Omlet",
+    "category": "Kahvaltı & Atıştırmalık",
+    "mainIngredient": "yumurta ve kaşar",
+    "time": 29,
+    "calories": 382,
+    "protein": 22,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Yumurta ve kaşar ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "300 g yumurta ve kaşar",
+      "2 yumurta veya 1 kase yoğurt",
+      "1 yemek kaşığı zeytinyağı",
+      "Taze yeşillik",
+      "Pul biber, tuz ve karabiber"
+    ],
+    "steps": [
+      "Tüm malzemeleri tezgâhta hazırlayın.",
+      "Ana malzemeyi tavada ya da karıştırma kabında tarifin kıvamına getirin.",
+      "Baharat ve taze yeşillikleri ekleyin.",
+      "Tam buğday ekmeği ve domatesle bekletmeden servis edin."
+    ],
+    "image": "assets/photos/home-cacik.webp"
+  },
+  {
+    "id": 193,
+    "slug": "patatesli-yumurta",
+    "name": "Patatesli Yumurta",
+    "category": "Kahvaltı & Atıştırmalık",
+    "mainIngredient": "patates ve yumurta",
+    "time": 20,
+    "calories": 404,
+    "protein": 16,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Patates ve yumurta ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "300 g patates ve yumurta",
+      "2 yumurta veya 1 kase yoğurt",
+      "1 yemek kaşığı zeytinyağı",
+      "Taze yeşillik",
+      "Pul biber, tuz ve karabiber"
+    ],
+    "steps": [
+      "Tüm malzemeleri tezgâhta hazırlayın.",
+      "Ana malzemeyi tavada ya da karıştırma kabında tarifin kıvamına getirin.",
+      "Baharat ve taze yeşillikleri ekleyin.",
+      "Tam buğday ekmeği ve domatesle bekletmeden servis edin."
+    ],
+    "image": "assets/photos/breakfast.webp"
+  },
+  {
+    "id": 194,
+    "slug": "peynirli-pisi-tabagi",
+    "name": "Peynirli Pişi Tabağı",
+    "category": "Kahvaltı & Atıştırmalık",
+    "mainIngredient": "hamur ve beyaz peynir",
+    "time": 20,
+    "calories": 316,
+    "protein": 18,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Hamur ve beyaz peynir ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "300 g hamur ve beyaz peynir",
+      "2 yumurta veya 1 kase yoğurt",
+      "1 yemek kaşığı zeytinyağı",
+      "Taze yeşillik",
+      "Pul biber, tuz ve karabiber"
+    ],
+    "steps": [
+      "Tüm malzemeleri tezgâhta hazırlayın.",
+      "Ana malzemeyi tavada ya da karıştırma kabında tarifin kıvamına getirin.",
+      "Baharat ve taze yeşillikleri ekleyin.",
+      "Tam buğday ekmeği ve domatesle bekletmeden servis edin."
+    ],
+    "image": "assets/photos/home-cacik.webp"
+  },
+  {
+    "id": 195,
+    "slug": "simit-sandvic",
+    "name": "Simit Sandviç",
+    "category": "Kahvaltı & Atıştırmalık",
+    "mainIngredient": "simit ve peynir",
+    "time": 26,
+    "calories": 338,
+    "protein": 20,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Simit ve peynir ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "300 g simit ve peynir",
+      "2 yumurta veya 1 kase yoğurt",
+      "1 yemek kaşığı zeytinyağı",
+      "Taze yeşillik",
+      "Pul biber, tuz ve karabiber"
+    ],
+    "steps": [
+      "Tüm malzemeleri tezgâhta hazırlayın.",
+      "Ana malzemeyi tavada ya da karıştırma kabında tarifin kıvamına getirin.",
+      "Baharat ve taze yeşillikleri ekleyin.",
+      "Tam buğday ekmeği ve domatesle bekletmeden servis edin."
+    ],
+    "image": "assets/photos/home-cacik.webp"
+  },
+  {
+    "id": 196,
+    "slug": "acuka-citir-ekmek",
+    "name": "Acuka & Çıtır Ekmek",
+    "category": "Kahvaltı & Atıştırmalık",
+    "mainIngredient": "ceviz ve biber salçası",
+    "time": 29,
+    "calories": 360,
+    "protein": 22,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Ceviz ve biber salçası ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "300 g ceviz ve biber salçası",
+      "2 yumurta veya 1 kase yoğurt",
+      "1 yemek kaşığı zeytinyağı",
+      "Taze yeşillik",
+      "Pul biber, tuz ve karabiber"
+    ],
+    "steps": [
+      "Tüm malzemeleri tezgâhta hazırlayın.",
+      "Ana malzemeyi tavada ya da karıştırma kabında tarifin kıvamına getirin.",
+      "Baharat ve taze yeşillikleri ekleyin.",
+      "Tam buğday ekmeği ve domatesle bekletmeden servis edin."
+    ],
+    "image": "assets/photos/home-salad.webp"
+  },
+  {
+    "id": 197,
+    "slug": "nohutlu-kisir",
+    "name": "Nohutlu Kısır",
+    "category": "Kahvaltı & Atıştırmalık",
+    "mainIngredient": "bulgur ve nohut",
+    "time": 20,
+    "calories": 382,
+    "protein": 16,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Bulgur ve nohut ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "300 g bulgur ve nohut",
+      "2 yumurta veya 1 kase yoğurt",
+      "1 yemek kaşığı zeytinyağı",
+      "Taze yeşillik",
+      "Pul biber, tuz ve karabiber"
+    ],
+    "steps": [
+      "Tüm malzemeleri tezgâhta hazırlayın.",
+      "Ana malzemeyi tavada ya da karıştırma kabında tarifin kıvamına getirin.",
+      "Baharat ve taze yeşillikleri ekleyin.",
+      "Tam buğday ekmeği ve domatesle bekletmeden servis edin."
+    ],
+    "image": "assets/photos/breakfast.webp"
+  },
+  {
+    "id": 198,
+    "slug": "yogurtlu-havuc-tarator",
+    "name": "Yoğurtlu Havuç Tarator",
+    "category": "Kahvaltı & Atıştırmalık",
+    "mainIngredient": "havuç ve yoğurt",
+    "time": 23,
+    "calories": 404,
+    "protein": 18,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Havuç ve yoğurt ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "300 g havuç ve yoğurt",
+      "2 yumurta veya 1 kase yoğurt",
+      "1 yemek kaşığı zeytinyağı",
+      "Taze yeşillik",
+      "Pul biber, tuz ve karabiber"
+    ],
+    "steps": [
+      "Tüm malzemeleri tezgâhta hazırlayın.",
+      "Ana malzemeyi tavada ya da karıştırma kabında tarifin kıvamına getirin.",
+      "Baharat ve taze yeşillikleri ekleyin.",
+      "Tam buğday ekmeği ve domatesle bekletmeden servis edin."
+    ],
+    "image": "assets/photos/home-cacik.webp"
+  },
+  {
+    "id": 199,
+    "slug": "kayseri-mantisi",
+    "name": "Kayseri Mantısı",
+    "category": "Pilav & Mantı",
+    "mainIngredient": "minik mantı ve yoğurt",
+    "time": 25,
+    "calories": 446,
+    "protein": 16,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Minik mantı ve yoğurt ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "350 g minik mantı ve yoğurt",
+      "1 yemek kaşığı tereyağı",
+      "1 yemek kaşığı zeytinyağı",
+      "2 su bardağı sıcak su",
+      "1 kase yoğurt",
+      "Tuz, nane ve pul biber"
+    ],
+    "steps": [
+      "Ana malzemeyi hazırlayıp fazla nişastasını giderin.",
+      "Tereyağı ve zeytinyağında 2–3 dakika çevirin.",
+      "Sıcak suyu ekleyip kapağı kapalı olarak kısık ateşte pişirin.",
+      "Dinlendirip yoğurt ve baharatlı yağla servis edin."
+    ],
+    "image": "assets/photos/home-rice.webp"
+  },
+  {
+    "id": 200,
+    "slug": "sinop-mantisi",
+    "name": "Sinop Mantısı",
+    "category": "Pilav & Mantı",
+    "mainIngredient": "mantı ve ceviz",
+    "time": 31,
+    "calories": 468,
+    "protein": 18,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Mantı ve ceviz ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "350 g mantı ve ceviz",
+      "1 yemek kaşığı tereyağı",
+      "1 yemek kaşığı zeytinyağı",
+      "2 su bardağı sıcak su",
+      "1 kase yoğurt",
+      "Tuz, nane ve pul biber"
+    ],
+    "steps": [
+      "Ana malzemeyi hazırlayıp fazla nişastasını giderin.",
+      "Tereyağı ve zeytinyağında 2–3 dakika çevirin.",
+      "Sıcak suyu ekleyip kapağı kapalı olarak kısık ateşte pişirin.",
+      "Dinlendirip yoğurt ve baharatlı yağla servis edin."
+    ],
+    "image": "assets/photos/manti.webp"
+  },
+  {
+    "id": 201,
+    "slug": "eriste-mantisi",
+    "name": "Erişte Mantısı",
+    "category": "Pilav & Mantı",
+    "mainIngredient": "erişte ve yoğurt",
+    "time": 34,
+    "calories": 490,
+    "protein": 20,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Erişte ve yoğurt ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "350 g erişte ve yoğurt",
+      "1 yemek kaşığı tereyağı",
+      "1 yemek kaşığı zeytinyağı",
+      "2 su bardağı sıcak su",
+      "1 kase yoğurt",
+      "Tuz, nane ve pul biber"
+    ],
+    "steps": [
+      "Ana malzemeyi hazırlayıp fazla nişastasını giderin.",
+      "Tereyağı ve zeytinyağında 2–3 dakika çevirin.",
+      "Sıcak suyu ekleyip kapağı kapalı olarak kısık ateşte pişirin.",
+      "Dinlendirip yoğurt ve baharatlı yağla servis edin."
+    ],
+    "image": "assets/photos/home-rice.webp"
+  },
+  {
+    "id": 202,
+    "slug": "tavuklu-ic-pilav",
+    "name": "Tavuklu İç Pilav",
+    "category": "Pilav & Mantı",
+    "mainIngredient": "pirinç ve tavuk",
+    "time": 37,
+    "calories": 512,
+    "protein": 22,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Pirinç ve tavuk ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "350 g pirinç ve tavuk",
+      "1 yemek kaşığı tereyağı",
+      "1 yemek kaşığı zeytinyağı",
+      "2 su bardağı sıcak su",
+      "1 kase yoğurt",
+      "Tuz, nane ve pul biber"
+    ],
+    "steps": [
+      "Ana malzemeyi hazırlayıp fazla nişastasını giderin.",
+      "Tereyağı ve zeytinyağında 2–3 dakika çevirin.",
+      "Sıcak suyu ekleyip kapağı kapalı olarak kısık ateşte pişirin.",
+      "Dinlendirip yoğurt ve baharatlı yağla servis edin."
+    ],
+    "image": "assets/photos/home-rice.webp"
+  },
+  {
+    "id": 203,
+    "slug": "meyhane-pilavi",
+    "name": "Meyhane Pilavı",
+    "category": "Pilav & Mantı",
+    "mainIngredient": "bulgur ve biber",
+    "time": 28,
+    "calories": 534,
+    "protein": 16,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Bulgur ve biber ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "350 g bulgur ve biber",
+      "1 yemek kaşığı tereyağı",
+      "1 yemek kaşığı zeytinyağı",
+      "2 su bardağı sıcak su",
+      "1 kase yoğurt",
+      "Tuz, nane ve pul biber"
+    ],
+    "steps": [
+      "Ana malzemeyi hazırlayıp fazla nişastasını giderin.",
+      "Tereyağı ve zeytinyağında 2–3 dakika çevirin.",
+      "Sıcak suyu ekleyip kapağı kapalı olarak kısık ateşte pişirin.",
+      "Dinlendirip yoğurt ve baharatlı yağla servis edin."
+    ],
+    "image": "assets/photos/manti.webp"
+  },
+  {
+    "id": 204,
+    "slug": "nohutlu-pirinc-pilavi",
+    "name": "Nohutlu Pirinç Pilavı",
+    "category": "Pilav & Mantı",
+    "mainIngredient": "pirinç ve nohut",
+    "time": 28,
+    "calories": 446,
+    "protein": 18,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Pirinç ve nohut ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "350 g pirinç ve nohut",
+      "1 yemek kaşığı tereyağı",
+      "1 yemek kaşığı zeytinyağı",
+      "2 su bardağı sıcak su",
+      "1 kase yoğurt",
+      "Tuz, nane ve pul biber"
+    ],
+    "steps": [
+      "Ana malzemeyi hazırlayıp fazla nişastasını giderin.",
+      "Tereyağı ve zeytinyağında 2–3 dakika çevirin.",
+      "Sıcak suyu ekleyip kapağı kapalı olarak kısık ateşte pişirin.",
+      "Dinlendirip yoğurt ve baharatlı yağla servis edin."
+    ],
+    "image": "assets/photos/home-rice.webp"
+  },
+  {
+    "id": 205,
+    "slug": "mercimekli-bulgur-pilavi",
+    "name": "Mercimekli Bulgur Pilavı",
+    "category": "Pilav & Mantı",
+    "mainIngredient": "bulgur ve yeşil mercimek",
+    "time": 34,
+    "calories": 468,
+    "protein": 20,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Bulgur ve yeşil mercimek ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "350 g bulgur ve yeşil mercimek",
+      "1 yemek kaşığı tereyağı",
+      "1 yemek kaşığı zeytinyağı",
+      "2 su bardağı sıcak su",
+      "1 kase yoğurt",
+      "Tuz, nane ve pul biber"
+    ],
+    "steps": [
+      "Ana malzemeyi hazırlayıp fazla nişastasını giderin.",
+      "Tereyağı ve zeytinyağında 2–3 dakika çevirin.",
+      "Sıcak suyu ekleyip kapağı kapalı olarak kısık ateşte pişirin.",
+      "Dinlendirip yoğurt ve baharatlı yağla servis edin."
+    ],
+    "image": "assets/photos/manti.webp"
+  },
+  {
+    "id": 206,
+    "slug": "domatesli-sehriye-pilavi",
+    "name": "Domatesli Şehriye Pilavı",
+    "category": "Pilav & Mantı",
+    "mainIngredient": "arpa şehriye ve domates",
+    "time": 37,
+    "calories": 490,
+    "protein": 22,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Arpa şehriye ve domates ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "350 g arpa şehriye ve domates",
+      "1 yemek kaşığı tereyağı",
+      "1 yemek kaşığı zeytinyağı",
+      "2 su bardağı sıcak su",
+      "1 kase yoğurt",
+      "Tuz, nane ve pul biber"
+    ],
+    "steps": [
+      "Ana malzemeyi hazırlayıp fazla nişastasını giderin.",
+      "Tereyağı ve zeytinyağında 2–3 dakika çevirin.",
+      "Sıcak suyu ekleyip kapağı kapalı olarak kısık ateşte pişirin.",
+      "Dinlendirip yoğurt ve baharatlı yağla servis edin."
+    ],
+    "image": "assets/photos/manti.webp"
+  },
+  {
+    "id": 207,
+    "slug": "firin-sutlac",
+    "name": "Fırın Sütlaç",
+    "category": "Tatlı",
+    "mainIngredient": "süt ve pirinç",
+    "time": 22,
+    "calories": 296,
+    "protein": 6,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Süt ve pirinç ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "400 g süt ve pirinç",
+      "2 su bardağı süt",
+      "3 yemek kaşığı toz şeker",
+      "1 tatlı kaşığı vanilya",
+      "Servis için tarçın veya ceviz"
+    ],
+    "steps": [
+      "Ana malzemeyi uygun boy bir tencereye alın.",
+      "Süt ve şekeri ekleyip orta ateşte karıştırarak pişirin.",
+      "Kıvam alınca vanilyayı ekleyip ocaktan alın.",
+      "Kaselere paylaştırıp tarçın veya cevizle servis edin."
+    ],
+    "image": "assets/photos/desserts.webp"
+  },
+  {
+    "id": 208,
+    "slug": "irmik-helvasi",
+    "name": "İrmik Helvası",
+    "category": "Tatlı",
+    "mainIngredient": "irmik ve süt",
+    "time": 28,
+    "calories": 318,
+    "protein": 8,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Irmik ve süt ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "400 g irmik ve süt",
+      "2 su bardağı süt",
+      "3 yemek kaşığı toz şeker",
+      "1 tatlı kaşığı vanilya",
+      "Servis için tarçın veya ceviz"
+    ],
+    "steps": [
+      "Ana malzemeyi uygun boy bir tencereye alın.",
+      "Süt ve şekeri ekleyip orta ateşte karıştırarak pişirin.",
+      "Kıvam alınca vanilyayı ekleyip ocaktan alın.",
+      "Kaselere paylaştırıp tarçın veya cevizle servis edin."
+    ],
+    "image": "assets/photos/desserts.webp"
+  },
+  {
+    "id": 209,
+    "slug": "revani",
+    "name": "Revani",
+    "category": "Tatlı",
+    "mainIngredient": "irmik ve portakal",
+    "time": 31,
+    "calories": 340,
+    "protein": 10,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Irmik ve portakal ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "400 g irmik ve portakal",
+      "2 su bardağı süt",
+      "3 yemek kaşığı toz şeker",
+      "1 tatlı kaşığı vanilya",
+      "Servis için tarçın veya ceviz"
+    ],
+    "steps": [
+      "Ana malzemeyi uygun boy bir tencereye alın.",
+      "Süt ve şekeri ekleyip orta ateşte karıştırarak pişirin.",
+      "Kıvam alınca vanilyayı ekleyip ocaktan alın.",
+      "Kaselere paylaştırıp tarçın veya cevizle servis edin."
+    ],
+    "image": "assets/photos/desserts.webp"
+  },
+  {
+    "id": 210,
+    "slug": "sekerpare",
+    "name": "Şekerpare",
+    "category": "Tatlı",
+    "mainIngredient": "irmik ve badem",
+    "time": 34,
+    "calories": 362,
+    "protein": 12,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Irmik ve badem ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "400 g irmik ve badem",
+      "2 su bardağı süt",
+      "3 yemek kaşığı toz şeker",
+      "1 tatlı kaşığı vanilya",
+      "Servis için tarçın veya ceviz"
+    ],
+    "steps": [
+      "Ana malzemeyi uygun boy bir tencereye alın.",
+      "Süt ve şekeri ekleyip orta ateşte karıştırarak pişirin.",
+      "Kıvam alınca vanilyayı ekleyip ocaktan alın.",
+      "Kaselere paylaştırıp tarçın veya cevizle servis edin."
+    ],
+    "image": "assets/photos/desserts.webp"
+  },
+  {
+    "id": 211,
+    "slug": "kazandibi",
+    "name": "Kazandibi",
+    "category": "Tatlı",
+    "mainIngredient": "süt ve nişasta",
+    "time": 25,
+    "calories": 384,
+    "protein": 6,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Süt ve nişasta ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "400 g süt ve nişasta",
+      "2 su bardağı süt",
+      "3 yemek kaşığı toz şeker",
+      "1 tatlı kaşığı vanilya",
+      "Servis için tarçın veya ceviz"
+    ],
+    "steps": [
+      "Ana malzemeyi uygun boy bir tencereye alın.",
+      "Süt ve şekeri ekleyip orta ateşte karıştırarak pişirin.",
+      "Kıvam alınca vanilyayı ekleyip ocaktan alın.",
+      "Kaselere paylaştırıp tarçın veya cevizle servis edin."
+    ],
+    "image": "assets/photos/desserts.webp"
+  },
+  {
+    "id": 212,
+    "slug": "tavuk-gogsu-tatlisi",
+    "name": "Tavuk Göğsü Tatlısı",
+    "category": "Tatlı",
+    "mainIngredient": "süt ve pirinç unu",
+    "time": 25,
+    "calories": 296,
+    "protein": 8,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Süt ve pirinç unu ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "400 g süt ve pirinç unu",
+      "2 su bardağı süt",
+      "3 yemek kaşığı toz şeker",
+      "1 tatlı kaşığı vanilya",
+      "Servis için tarçın veya ceviz"
+    ],
+    "steps": [
+      "Ana malzemeyi uygun boy bir tencereye alın.",
+      "Süt ve şekeri ekleyip orta ateşte karıştırarak pişirin.",
+      "Kıvam alınca vanilyayı ekleyip ocaktan alın.",
+      "Kaselere paylaştırıp tarçın veya cevizle servis edin."
+    ],
+    "image": "assets/photos/desserts.webp"
+  },
+  {
+    "id": 213,
+    "slug": "ayva-tatlisi",
+    "name": "Ayva Tatlısı",
+    "category": "Tatlı",
+    "mainIngredient": "ayva ve ceviz",
+    "time": 31,
+    "calories": 318,
+    "protein": 10,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Ayva ve ceviz ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "400 g ayva ve ceviz",
+      "2 su bardağı süt",
+      "3 yemek kaşığı toz şeker",
+      "1 tatlı kaşığı vanilya",
+      "Servis için tarçın veya ceviz"
+    ],
+    "steps": [
+      "Ana malzemeyi uygun boy bir tencereye alın.",
+      "Süt ve şekeri ekleyip orta ateşte karıştırarak pişirin.",
+      "Kıvam alınca vanilyayı ekleyip ocaktan alın.",
+      "Kaselere paylaştırıp tarçın veya cevizle servis edin."
+    ],
+    "image": "assets/photos/desserts.webp"
+  },
+  {
+    "id": 214,
+    "slug": "kabak-tatlisi",
+    "name": "Kabak Tatlısı",
+    "category": "Tatlı",
+    "mainIngredient": "bal kabağı ve tahin",
+    "time": 34,
+    "calories": 340,
+    "protein": 12,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "45-dk-altı"
+    ],
+    "description": "Bal kabağı ve tahin ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "400 g bal kabağı ve tahin",
+      "2 su bardağı süt",
+      "3 yemek kaşığı toz şeker",
+      "1 tatlı kaşığı vanilya",
+      "Servis için tarçın veya ceviz"
+    ],
+    "steps": [
+      "Ana malzemeyi uygun boy bir tencereye alın.",
+      "Süt ve şekeri ekleyip orta ateşte karıştırarak pişirin.",
+      "Kıvam alınca vanilyayı ekleyip ocaktan alın.",
+      "Kaselere paylaştırıp tarçın veya cevizle servis edin."
+    ],
+    "image": "assets/photos/desserts.webp"
+  },
+  {
+    "id": 215,
+    "slug": "muhallebi",
+    "name": "Muhallebi",
+    "category": "Tatlı",
+    "mainIngredient": "süt ve vanilya",
+    "time": 25,
+    "calories": 362,
+    "protein": 6,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Süt ve vanilya ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "400 g süt ve vanilya",
+      "2 su bardağı süt",
+      "3 yemek kaşığı toz şeker",
+      "1 tatlı kaşığı vanilya",
+      "Servis için tarçın veya ceviz"
+    ],
+    "steps": [
+      "Ana malzemeyi uygun boy bir tencereye alın.",
+      "Süt ve şekeri ekleyip orta ateşte karıştırarak pişirin.",
+      "Kıvam alınca vanilyayı ekleyip ocaktan alın.",
+      "Kaselere paylaştırıp tarçın veya cevizle servis edin."
+    ],
+    "image": "assets/photos/desserts.webp"
+  },
+  {
+    "id": 216,
+    "slug": "yogurt-tatlisi",
+    "name": "Yoğurt Tatlısı",
+    "category": "Tatlı",
+    "mainIngredient": "yoğurt ve irmik",
+    "time": 28,
+    "calories": 384,
+    "protein": 8,
+    "servings": 4,
+    "tags": [
+      "Türk mutfağı",
+      "yeni",
+      "30-dk-altı"
+    ],
+    "description": "Yoğurt ve irmik ile hazırlanan, klasik lezzeti yoğun günlere uyarlayan pratik bir Türk mutfağı tarifi.",
+    "ingredients": [
+      "400 g yoğurt ve irmik",
+      "2 su bardağı süt",
+      "3 yemek kaşığı toz şeker",
+      "1 tatlı kaşığı vanilya",
+      "Servis için tarçın veya ceviz"
+    ],
+    "steps": [
+      "Ana malzemeyi uygun boy bir tencereye alın.",
+      "Süt ve şekeri ekleyip orta ateşte karıştırarak pişirin.",
+      "Kıvam alınca vanilyayı ekleyip ocaktan alın.",
+      "Kaselere paylaştırıp tarçın veya cevizle servis edin."
+    ],
+    "image": "assets/photos/desserts.webp"
   }
 ];
