@@ -19,9 +19,9 @@ jobs:
     steps:
       - name: Kaynak kodu al
         uses: actions/checkout@v4
-      - name: Pages yapılandır
+      - name: Pages ayarını yap
         uses: actions/configure-pages@v5
-      - name: Statik siteyi paketle
+      - name: Site paketini yükle
         uses: actions/upload-pages-artifact@v3
         with:
           path: .

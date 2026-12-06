@@ -1,1 +1,12 @@
-{"name":"Meal Planner 2.1","short_name":"Meal Planner","description":"216 tarifli akıllı haftalık yemek planlayıcı","lang":"tr","start_url":"./","scope":"./","display":"standalone","background_color":"#f4f3ed","theme_color":"#173b34","icons":[{"src":"assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
+{
+  "name": "Meal Planner 2.0",
+  "short_name": "Meal Planner",
+  "description": "216 tarif, haftalık plan ve akıllı alışveriş listesi",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f5ee",
+  "theme_color": "#173f35",
+  "icons": [{"src":"assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

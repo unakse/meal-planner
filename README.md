@@ -1,24 +1,39 @@
-# Meal Planner 2.1
+# Meal Planner 2.0 — Düzeltilmiş Sürüm
 
-GitHub Pages için bağımlılıksız, Türkçe haftalık yemek planlayıcı.
+Meal Planner 2.0'ın sıcak, koyu yeşil ve turuncu vurgulu tasarımı korunarak; tarif fotoğrafları, 4 kişilik miktarlar, kişi başı besin değerleri ve haftalık alışveriş hesabı yeniden düzenlendi.
 
-## Bu sürümde düzeltilenler
+## Bu sürümde neler var?
 
-- **216 tarifin her biri için ayrı, yerel ve tarif adıyla eşleşen görsel** üretildi. Görselin üzerinde önerilen yan lezzet de bulunur; başka tarife ait ilgisiz fotoğraf tekrarları yoktur.
-- Her tarifte **4 kişilik gerçekçi ölçüler** kullanılır. Et/tavuk/balık ana yemeklerinde temel protein miktarı çoğunlukla 600–750 g aralığındadır.
-- Kalori, protein, karbonhidrat, yağ ve lif değerleri, yapılandırılmış malzemelerin yaklaşık besin bileşiminden hesaplanıp **kişi başına** verilir. Değer, ana yemek ile önerilen yan lezzetin toplamını kapsar.
-- Haftalık alışveriş listesi yalnızca plandaki yemekleri toplar; aynı malzemeleri birleştirir, gramı kilograma ve mililitreyi litreye çevirir. Uygun ürünlerde paket satın alma önerisi gösterilir.
-- Yan lezzetlerin alışveriş listesine dahil edilmesi açılıp kapatılabilir.
-- 2, 4, 6 veya 8 kişi için malzeme miktarı tarif penceresinde ölçeklenebilir; veri setinin temel ölçüsü 4 kişidir.
+- **216 benzersiz tarif**, 14 kategori
+- **216 benzersiz, yerel WebP yemek görseli**
+- Görsellerde yemekle uyumlu cacık, salata, pilav, yoğurt, ekmek veya sebze gibi yan lezzetler
+- Bütün tariflerde varsayılan **4 kişilik miktarlar**
+- Tarif ekranında 2, 4, 6 veya 8 kişiye otomatik ölçekleme
+- Kalori, protein, karbonhidrat, yağ ve lif değerleri **kişi başına**
+- Besin değerlerinde ana yemek ile önerilen yan lezzet birlikte değerlendirilir
+- Yedi günlük haftalık plan ve dengeli otomatik plan
+- Alışveriş listesinde yalnızca haftalık plandaki yemekler
+- Evdeki kişi sayısına göre alışveriş miktarlarını ölçekleme
+- Aynı ürünü birleştirme ve g/kg, ml/L dönüşümü
+- Nohut, kuru fasulye, barbunya, pirinç, bulgur, şehriye ve makarna için ayrı ürün anahtarları
+- Yan lezzet malzemelerini listeye dahil etme/kapatma
+- Favoriler, arama, kategori/süre filtreleri, sıralama ve koyu tema
+- Mobil uyumlu arayüz, PWA ve GitHub Pages iş akışı
 
-## Yayınlama
+## GitHub'daki mevcut siteyi güncelleme
 
-1. Bu klasörün **içindeki tüm dosyaları** mevcut `meal-planner` depo klasörünün köküne kopyalayın. `.git` klasörünü silmeyin.
-2. GitHub Desktop'ta değişiklikleri `Meal Planner 2.1 recipe and nutrition corrections` özetiyle commit edin.
-3. `Push origin` düğmesine basın.
-4. Depoda **Settings → Pages → Source: GitHub Actions** seçili olmalıdır.
+1. `Meal-Planner-2.0-Corrected` klasörünün **içindeki tüm dosya ve klasörleri** seçin.
+2. Bilgisayarınızdaki mevcut `meal-planner` depo klasörünün içine kopyalayın.
+3. Windows sorarsa **Hedefteki dosyaları değiştir** seçeneğini kullanın.
+4. Mevcut `.git` klasörünü silmeyin.
+5. GitHub Desktop'ı açın.
+6. Summary alanına şunu yazın: `Restore Meal Planner 2.0 and correct recipes`
+7. **Commit to main**, ardından **Push origin** düğmesine basın.
+8. GitHub Actions, `.github/workflows/pages.yml` ile siteyi otomatik yayımlar.
 
-## Yerel test
+## Yerelde açma
+
+Service Worker ve göreli yolları doğru test etmek için klasörün içinde bir terminal açın:
 
 ```bash
 python3 -m http.server 8080
@@ -26,6 +41,31 @@ python3 -m http.server 8080
 
 Ardından `http://localhost:8080` adresini açın.
 
-## Veri notu
+## Proje yapısı
 
-Besin değerleri tıbbi öneri değildir; standart gıda bileşimlerinin yaklaşık değerleridir. Marka, pişirme kaybı ve porsiyonlamaya göre farklılık gösterebilir.
+```text
+.
+├── index.html
+├── styles.css
+├── app.js
+├── data/
+│   ├── meals.js
+│   └── meals.json
+├── assets/
+│   ├── hero.webp
+│   ├── icon.svg
+│   └── photos/              # 216 yerel tarif görseli
+├── .github/workflows/pages.yml
+├── manifest.json
+├── sw.js
+├── README.md
+└── TEST_REPORT.md
+```
+
+## Veri ve gizlilik
+
+Favoriler, haftalık plan, alışveriş işaretleri, kişi sayısı ve tema seçimi yalnızca tarayıcının `localStorage` alanında tutulur. Bir sunucuya gönderilmez. Tarayıcı verileri temizlenirse kişisel plan da silinir.
+
+## Besin değeri notu
+
+Değerler, yapılandırılmış malzeme miktarlarından hesaplanan **planlama amaçlı yaklaşık değerlerdir**. Marka, ürün, pişirme yöntemi ve servis miktarı sonucu değiştirebilir. Tıbbi beslenme veya diyetisyen önerisi değildir.
