@@ -1,37 +1,50 @@
-# Meal Planner 2.0 — 4K Görsel Doğrulama Raporu
+# Meal Planner 2.0 — Görsel performans doğrulama raporu
 
 ## Sonuç özeti
 
 - Tarif sayısı: **216**
-- Tarif görseli sayısı: **216**
-- Kahraman görseli sayısı: **1**
-- Toplam WebP görseli: **217**
-- Tarif görseli boyutu: **3840 × 2160 piksel (4K UHD)**
-- Kahraman görseli boyutu: **3840 × 2160 piksel (4K UHD)**
-- Eksik veya bozuk görsel: **0**
 - Benzersiz tarif görseli yolu: **216**
-- Görsel dosyası SHA-256 kaydı: **217 / 217**
+- 720 × 405 AVIF tarif görseli: **216 / 216**
+- 1440 × 810 AVIF tarif görseli: **216 / 216**
+- 960 × 540 WebP geri dönüş görseli: **216 / 216**
+- Kahraman görselleri: **4** (960/1600/2400 AVIF + 1600 WebP)
+- Toplam doğrulanan görsel dosyası: **652**
+- Eksik, bozuk veya yanlış boyutlu görsel: **0**
+- Görsel dosyası SHA-256 kaydı: **652 / 652**
 
-## Yapılan değişiklik
+## Boyut sonuçları
 
-- Meal Planner 2.0 tasarımı, tarif verileri, porsiyonlar, besin değerleri ve alışveriş mantığı değiştirilmedi.
-- Eski 800 × 520 piksel tarif görsellerinin alt kısmına gömülü düşük kaliteli başlık/etiket panelleri kaldırıldı.
-- Temiz yemek kompozisyonu standart 16:9 kadraja alındı.
-- Yerel kontrast iyileştirmesi, kademeli Lanczos büyütme ve kontrollü keskinleştirme uygulanarak bütün görseller 4K UHD boyutunda yeniden kodlandı.
-- WebP kalite değeri **92** olarak kullanıldı.
-- Büyük dosyaların sayfa açılışını gereksiz yere yavaşlatmaması için tarif kartlarında `loading="lazy"` ve `decoding="async"` korundu/eklendi.
-- Service Worker önbellek adı güncellenerek eski düşük çözünürlüklü görsellerin tarayıcı önbelleğinden gelmesi önlendi.
+- 720 px AVIF toplamı: **5.149.990 bayt**; ortalama **23.838 bayt**
+- 1440 px AVIF toplamı: **14.513.018 bayt**; ortalama **67.190 bayt**
+- 960 px WebP toplamı: **12.102.300 bayt**; ortalama **56.029 bayt**
+- Kahraman görselleri toplamı: **598.930 bayt**
+- Tüm optimize görsel kütüphanesi: **32.363.238 bayt**
+- Önceki 4K görsel kütüphanesi: **116.574.516 bayt**
+- Azalma: **%72,2**
+
+## Uygulanan teknikler
+
+- Sabit 3840 × 2160 dosyalar yerine cihaz genişliğine göre seçilen AVIF kaynakları
+- AVIF desteklemeyen tarayıcılar için WebP geri dönüşü
+- Tarif kartlarında `loading="lazy"`, `decoding="async"` ve `fetchpriority="low"`
+- Tarif penceresinde 1440 px kaynağı seçebilen yüksek öncelikli yükleme
+- Kahraman görselinde 960/1600/2400 px `srcset` ve ön yükleme bildirimi
+- İlk kurulumda bütün tarif görsellerini indirmeyen Service Worker
+- Yerel içerikte `stale-while-revalidate`, sayfa gezinmesinde `network-first` önbellek stratejisi
 
 ## Teknik doğrulama
 
 - `app.js`: JavaScript sözdizimi kontrolü başarılı
+- `sw.js`: JavaScript sözdizimi kontrolü başarılı
 - `data/meals.js`: JavaScript sözdizimi kontrolü başarılı
 - `data/meals.json`: JSON ayrıştırma kontrolü başarılı
-- Tarif → görsel yolu eşleştirmesi: **216 / 216**
-- Görsel kod çözme ve piksel boyutu kontrolü: **217 / 217**
+- `manifest.json`: JSON ayrıştırma kontrolü başarılı
+- Tarif → WebP/720 AVIF/1440 AVIF eşleştirmesi: **216 / 216**
+- Görsel kod çözme ve piksel boyutu kontrolü: **652 / 652**
 - GitHub Pages iş akışı: mevcut
+- Yerel HTTP dosya erişim testleri: başarılı
 - ZIP bütünlük testi: teslim paketi oluşturulduktan sonra uygulanmıştır
 
-## Yayın notu
+## Görsel kabul notu
 
-Bu sürüm, önceki Meal Planner 2.0 dosyalarının üzerine kopyalanmalıdır. Tarayıcıda eski görseller görülürse GitHub Pages yayını tamamlandıktan sonra sayfa bir kez zorla yenilenmelidir (`Ctrl+F5` veya macOS'ta `Cmd+Shift+R`).
+Örnek tarif görselleri 1440 px AVIF çıktılar üzerinden görsel olarak kontrol edildi. Yemek kompozisyonları ve yan lezzetler korunurken 4K büyütmenin getirdiği gereksiz veri yükü kaldırıldı. Gerçek cihazlarda son kabul için güncel Chrome/Edge, Safari ve mobil tarayıcıda kısa bir yayın sonrası kontrol önerilir.
