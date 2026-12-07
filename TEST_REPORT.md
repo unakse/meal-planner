@@ -1,55 +1,37 @@
-# Meal Planner 2.0 — Doğrulama Raporu
+# Meal Planner 2.0 — 4K Görsel Doğrulama Raporu
 
 ## Sonuç özeti
 
 - Tarif sayısı: **216**
-- Kategori sayısı: **14**
-- Benzersiz tarif adı: **216**
-- Benzersiz görsel yolu: **216**
-- Dosya özetiyle benzersiz görsel: **216**
-- Algısal özetle benzersiz görsel: **216**
-- Eksik görsel: **0**
-- Standart porsiyon: **4 kişi**
-- Kişi başı kalori aralığı: **300–1042 kcal**
-- Kişi başı protein aralığı: **9,6–81,5 g**
+- Tarif görseli sayısı: **216**
+- Kahraman görseli sayısı: **1**
+- Toplam WebP görseli: **217**
+- Tarif görseli boyutu: **3840 × 2160 piksel (4K UHD)**
+- Kahraman görseli boyutu: **3840 × 2160 piksel (4K UHD)**
+- Eksik veya bozuk görsel: **0**
+- Benzersiz tarif görseli yolu: **216**
+- Görsel dosyası SHA-256 kaydı: **217 / 217**
 
-## Kontroller
+## Yapılan değişiklik
 
-### Tasarım ve görsel
+- Meal Planner 2.0 tasarımı, tarif verileri, porsiyonlar, besin değerleri ve alışveriş mantığı değiştirilmedi.
+- Eski 800 × 520 piksel tarif görsellerinin alt kısmına gömülü düşük kaliteli başlık/etiket panelleri kaldırıldı.
+- Temiz yemek kompozisyonu standart 16:9 kadraja alındı.
+- Yerel kontrast iyileştirmesi, kademeli Lanczos büyütme ve kontrollü keskinleştirme uygulanarak bütün görseller 4K UHD boyutunda yeniden kodlandı.
+- WebP kalite değeri **92** olarak kullanıldı.
+- Büyük dosyaların sayfa açılışını gereksiz yere yavaşlatmaması için tarif kartlarında `loading="lazy"` ve `decoding="async"` korundu/eklendi.
+- Service Worker önbellek adı güncellenerek eski düşük çözünürlüklü görsellerin tarayıcı önbelleğinden gelmesi önlendi.
 
-- Meal Planner 2.0'ın koyu yeşil, krem ve turuncu görsel dili korundu.
-- Ana kahraman alanı, koleksiyon kartları, filtreler, tarif kartları, plan ve alışveriş bölümleri responsive olarak düzenlendi.
-- 14 kategori için yemek odaklı AI fotoğraf sayfaları üretildi ve tariflere ayrı yerel WebP dosyaları olarak uygulandı.
-- 216 görselin dosya özeti ve algısal özeti ayrı bulundu; birebir görsel tekrarı tespit edilmedi.
-- Her tarif görselinin erişilebilir alternatif metninde yemek ve önerilen yan lezzet bulunuyor.
+## Teknik doğrulama
 
-### Porsiyon ve besin değeri
+- `app.js`: JavaScript sözdizimi kontrolü başarılı
+- `data/meals.js`: JavaScript sözdizimi kontrolü başarılı
+- `data/meals.json`: JSON ayrıştırma kontrolü başarılı
+- Tarif → görsel yolu eşleştirmesi: **216 / 216**
+- Görsel kod çözme ve piksel boyutu kontrolü: **217 / 217**
+- GitHub Pages iş akışı: mevcut
+- ZIP bütünlük testi: teslim paketi oluşturulduktan sonra uygulanmıştır
 
-- Tariflerin tamamı 4 kişilik yapılandırılmış malzemeler içeriyor.
-- Et, tavuk ve benzeri ana proteinli tariflerde önceki 100 g/4 kişi sorunu için otomatik denetim uygulandı.
-- Örnek kontrol: **Etli Nohut** tarifinde 4 kişi için **450 g dana kuşbaşı + 360 g nohut** bulunuyor.
-- Kalori, protein, karbonhidrat, yağ ve lif değerleri ana yemek ve yan lezzet malzemelerinden kişi başına hesaplandı.
-- Tarif ekranındaki 2/4/6/8 kişi seçimi malzeme miktarlarını oransal olarak ölçekliyor; kişi başı besin değeri değişmiyor.
+## Yayın notu
 
-### Alışveriş listesi
-
-- Hesaplama yalnızca haftalık plandaki tarifler üzerinden yapılıyor.
-- Evdeki kişi sayısı 2/4/6/8 olduğunda bütün miktarlar aynı oranla ölçekleniyor.
-- Yan lezzet malzemeleri varsayılan olarak dahil; kullanıcı kapatabiliyor.
-- Gramlar kilogram, mililitreler litre biçimine otomatik dönüştürülüyor.
-- Nohut, kuru fasulye, barbunya, pirinç, bulgur, şehriye ve makarna ayrı ürün anahtarlarıyla tutuluyor.
-- Yedi tariflik örnek plan testinde 25 alışveriş kalemi üretildi; 360 g nohut ve 360 g barbunya ayrı kaldı.
-
-### Teknik
-
-- `app.js`: JavaScript sözdizimi başarılı
-- `data/meals.js`: JavaScript sözdizimi başarılı
-- HTML içindeki yerel dosya referansları: başarılı
-- Uygulama içi tekil DOM kimliği referansları: başarılı
-- Yerel HTTP testleri: 7/7 başarılı
-- Test edilen yollar: ana sayfa, HTML, CSS, uygulama JavaScript'i, tarif verisi, hero görseli ve son tarif görseli
-- GitHub Pages iş akışı ve göreli yollar mevcut
-
-## Sınırlar
-
-Besin değerleri gıda bileşimi ortalamalarından üretilen yaklaşık planlama değerleridir; marka ve pişirme kaybı gibi değişkenler nedeniyle klinik hassasiyet iddiası taşımaz. Yayından sonra gerçek telefon, Edge ve Safari üzerinde son kullanıcı kabul kontrolü önerilir.
+Bu sürüm, önceki Meal Planner 2.0 dosyalarının üzerine kopyalanmalıdır. Tarayıcıda eski görseller görülürse GitHub Pages yayını tamamlandıktan sonra sayfa bir kez zorla yenilenmelidir (`Ctrl+F5` veya macOS'ta `Cmd+Shift+R`).

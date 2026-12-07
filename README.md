@@ -1,11 +1,13 @@
-# Meal Planner 2.0 — Düzeltilmiş Sürüm
+# Meal Planner 2.0 — 4K Görsel Sürümü
 
-Meal Planner 2.0'ın sıcak, koyu yeşil ve turuncu vurgulu tasarımı korunarak; tarif fotoğrafları, 4 kişilik miktarlar, kişi başı besin değerleri ve haftalık alışveriş hesabı yeniden düzenlendi.
+Meal Planner 2.0'ın sıcak, koyu yeşil ve turuncu vurgulu tasarımı aynen korunarak tüm yemek görselleri 4K UHD kalitesine yükseltildi. Tarifler, porsiyonlar, besin değerleri ve haftalık alışveriş hesapları değiştirilmedi.
 
 ## Bu sürümde neler var?
 
 - **216 benzersiz tarif**, 14 kategori
-- **216 benzersiz, yerel WebP yemek görseli**
+- **216 benzersiz, yerel 4K UHD (3840 × 2160) WebP yemek görseli**
+- **4K UHD (3840 × 2160) kahraman görseli**
+- Düşük çözünürlüklü görsellere gömülü başlık/etiket alanları kaldırılarak yemek odaklı temiz kadraj
 - Görsellerde yemekle uyumlu cacık, salata, pilav, yoğurt, ekmek veya sebze gibi yan lezzetler
 - Bütün tariflerde varsayılan **4 kişilik miktarlar**
 - Tarif ekranında 2, 4, 6 veya 8 kişiye otomatik ölçekleme
@@ -22,12 +24,12 @@ Meal Planner 2.0'ın sıcak, koyu yeşil ve turuncu vurgulu tasarımı korunarak
 
 ## GitHub'daki mevcut siteyi güncelleme
 
-1. `Meal-Planner-2.0-Corrected` klasörünün **içindeki tüm dosya ve klasörleri** seçin.
+1. `Meal-Planner-2.0-4K` klasörünün **içindeki tüm dosya ve klasörleri** seçin.
 2. Bilgisayarınızdaki mevcut `meal-planner` depo klasörünün içine kopyalayın.
 3. Windows sorarsa **Hedefteki dosyaları değiştir** seçeneğini kullanın.
 4. Mevcut `.git` klasörünü silmeyin.
 5. GitHub Desktop'ı açın.
-6. Summary alanına şunu yazın: `Restore Meal Planner 2.0 and correct recipes`
+6. Summary alanına şunu yazın: `Upgrade all Meal Planner images to 4K`
 7. **Commit to main**, ardından **Push origin** düğmesine basın.
 8. GitHub Actions, `.github/workflows/pages.yml` ile siteyi otomatik yayımlar.
 
@@ -54,7 +56,7 @@ Ardından `http://localhost:8080` adresini açın.
 ├── assets/
 │   ├── hero.webp
 │   ├── icon.svg
-│   └── photos/              # 216 yerel tarif görseli
+│   └── photos/              # 216 yerel 4K UHD tarif görseli
 ├── .github/workflows/pages.yml
 ├── manifest.json
 ├── sw.js
