@@ -9,8 +9,8 @@ const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const byId=id=>meals.find(m=>m.id===Number(id));
 const trLower=s=>(s||'').toLocaleLowerCase('tr-TR');
 const esc=s=>String(s).replace(/[&<>'"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[c]));
-function imageVariants(path){const slash=path.lastIndexOf('/');const dir=path.slice(0,slash);const file=path.slice(slash+1).replace(/\.webp$/i,'');return{small:`${dir}/avif/720/${file}.avif`,large:`${dir}/avif/1440/${file}.avif`}}
-function mealPicture(m,{className='',alt=`${m.name} ve yanında ${m.side.name}`,sizes='(max-width: 540px) calc(100vw - 40px), (max-width: 1180px) 50vw, 340px',loading='lazy',priority='low'}={}){const v=imageVariants(m.image);return `<picture class="meal-picture"><source type="image/avif" srcset="${esc(v.small)} 720w, ${esc(v.large)} 1440w" sizes="${esc(sizes)}"><img class="${esc(className)}" src="${esc(m.image)}" alt="${esc(alt)}" loading="${loading}" decoding="async" fetchpriority="${priority}" width="960" height="540"></picture>`}
+function imageVariants(path){const slash=path.lastIndexOf('/');const dir=path.slice(0,slash);const file=path.slice(slash+1).replace(/\.webp$/i,'');return{small:`${dir}/avif/800/${file}.avif`,large:`${dir}/avif/1920/${file}.avif`}}
+function mealPicture(m,{className='',alt=`${m.name} ve yanında ${m.side.name}`,sizes='(max-width: 540px) calc(100vw - 40px), (max-width: 1180px) 50vw, 340px',loading='lazy',priority='low'}={}){const v=imageVariants(m.image);return `<picture class="meal-picture"><source type="image/avif" srcset="${esc(v.small)} 800w, ${esc(v.large)} 1920w" sizes="${esc(sizes)}"><img class="${esc(className)}" src="${esc(m.image)}" alt="${esc(alt)}" loading="${loading}" decoding="async" fetchpriority="${priority}" width="1200" height="675"></picture>`}
 let toastTimer;
 function toast(message){const el=$('#toast');el.textContent=message;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2600)}
 

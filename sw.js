@@ -1,4 +1,4 @@
-const CACHE='meal-planner-2-0-responsive-v1';
+const CACHE='meal-planner-2-0-crisp-v2';
 const CORE=['./','./index.html','./styles.css','./app.js','./data/meals.js','./manifest.json','./assets/icon.svg'];
 
 self.addEventListener('install',event=>event.waitUntil(
