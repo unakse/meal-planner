@@ -1,84 +1,13 @@
 <!doctype html>
-<html lang="tr">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#173f35">
-  <meta name="description" content="216 tarif, dengeli haftalık plan ve doğru miktarlı alışveriş listesi.">
-  <title>Meal Planner 2.0</title>
-  <link rel="manifest" href="manifest.json">
-  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-  <link rel="preload" as="image" href="assets/hero-1920.avif" imagesrcset="assets/hero-1200.avif 1200w, assets/hero-1920.avif 1920w, assets/hero-2880.avif 2880w" imagesizes="100vw" type="image/avif" fetchpriority="high">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-</head>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0f766e"><title>Meal Planner 2.0</title><meta name="description" content="216 tarifli, hızlı ve mobil haftalık yemek planlayıcı"><link rel="manifest" href="manifest.json"><link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="styles.css"></head>
 <body>
-<a class="skip-link" href="#main">İçeriğe geç</a>
-<header class="site-header">
-  <a class="brand" href="#home" aria-label="Meal Planner ana sayfa">
-    <span class="brand-mark">M</span><span><strong>Meal Planner</strong><small>Haftanı lezzetle planla</small></span>
-  </a>
-  <nav class="desktop-nav" aria-label="Ana menü">
-    <a class="active" href="#recipes">Tarifler</a><a href="#planner">Haftalık plan</a><a href="#shopping">Alışveriş</a><button id="favoritesNav" class="nav-button">Favoriler</button>
-  </nav>
-  <div class="header-actions"><button id="themeToggle" class="icon-btn" aria-label="Temayı değiştir">☾</button><button id="planCta" class="btn btn-primary">Haftamı planla</button></div>
-</header>
-<main id="main">
-  <section id="home" class="hero">
-    <picture class="hero-media" aria-hidden="true"><source type="image/avif" srcset="assets/hero-1200.avif 1200w, assets/hero-1920.avif 1920w, assets/hero-2880.avif 2880w" sizes="100vw"><img src="assets/hero.webp" alt="" width="1920" height="1080" decoding="async" fetchpriority="high"></picture>
-    <div class="hero-overlay"></div>
-    <div class="hero-content">
-      <span class="eyebrow"><span></span> MEAL PLANNER 2.0 TASARIMI</span>
-      <h1>Bugün ne<br><em>pişirsek?</em></h1>
-      <p>216 özenli tarif, 4 kişilik gerçekçi miktarlar ve kişi başı besin değerleriyle haftan artık çok daha kolay.</p>
-      <div class="hero-actions"><a class="btn btn-accent" href="#recipes">Tarifleri keşfet <span>→</span></a><button class="btn btn-ghost" id="autoPlanHero">Sürpriz plan oluştur</button></div>
-      <div class="hero-stats"><div><strong>216</strong><span>farklı tarif</span></div><div><strong>14</strong><span>mutfak kategorisi</span></div><div><strong>4</strong><span>kişilik dengeli ölçü</span></div></div>
-    </div>
-    <div class="hero-note"><span class="note-icon">✦</span><div><small>BUGÜNÜN SOFRASI</small><strong>Hünkar Beğendi</strong><span>Yanında cacık ve salatayla</span></div><button data-open-meal="62" aria-label="Tarifi aç">→</button></div>
-  </section>
-
-  <section class="collections section-shell" aria-labelledby="collectionsTitle">
-    <div class="section-heading"><div><span class="kicker">Hızlı seçimler</span><h2 id="collectionsTitle">Sofrana göre seç</h2></div><p>Vaktine, damak zevkine ve sofranın havasına uygun koleksiyonu keşfet.</p></div>
-    <div class="collection-grid">
-      <button class="collection-card turkish" data-collection="Türk Mutfağı"><span class="collection-no">01</span><div><small>GELENEKSEL</small><strong>Türk Mutfağı</strong><span>Ev yemeklerinden yöresel lezzetlere</span></div><b>→</b></button>
-      <button class="collection-card quick" data-collection="30 Dakikada"><span class="collection-no">02</span><div><small>PRATİK</small><strong>30 Dakikada</strong><span>Yoğun günler için hızlı tarifler</span></div><b>→</b></button>
-      <button class="collection-card light" data-collection="Hafif Sofralar"><span class="collection-no">03</span><div><small>DENGELİ</small><strong>Hafif Sofralar</strong><span>500 kalorinin altında seçenekler</span></div><b>→</b></button>
-    </div>
-  </section>
-
-  <section id="recipes" class="recipes-section section-shell">
-    <div class="section-heading recipes-heading"><div><span class="kicker">Tarif kütüphanesi</span><h2>Bu hafta ne pişiyor?</h2></div><div class="count-pill"><strong id="resultCount">216</strong> tarif</div></div>
-    <div class="filter-panel">
-      <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Tarif veya malzeme ara…" autocomplete="off"></label>
-      <div id="categoryFilters" class="chips" role="group" aria-label="Kategori filtresi"></div>
-      <div class="filter-actions"><label>Süre <select id="timeFilter"><option value="all">Tümü</option><option value="30">30 dk ve altı</option><option value="45">45 dk ve altı</option></select></label><label>Sırala <select id="sortSelect"><option value="featured">Önerilen</option><option value="time">En hızlı</option><option value="calories">En düşük kalori</option><option value="protein">En yüksek protein</option><option value="name">Ada göre</option></select></label><button id="clearFilters" class="text-btn">Filtreleri temizle</button></div>
-    </div>
-    <div id="mealGrid" class="meal-grid" aria-live="polite"></div>
-    <div class="load-wrap"><button id="loadMore" class="btn btn-outline">Daha fazla tarif göster</button></div>
-  </section>
-
-  <section id="planner" class="planner-section">
-    <div class="section-shell">
-      <div class="section-heading inverse"><div><span class="kicker">Haftanı planla</span><h2>7 gün, tek bakışta</h2></div><div class="planner-controls"><label>Evde <select id="householdSize"><option>2</option><option selected>4</option><option>6</option><option>8</option></select> kişi</label><button id="autoPlan" class="btn btn-accent">Dengeli plan oluştur</button><button id="clearPlan" class="btn btn-dark-outline">Planı temizle</button></div></div>
-      <p class="planner-intro">Tarif kartındaki “Plana ekle” düğmesiyle bir gün seç veya dengeli planı tek tıkla oluştur. Alışveriş miktarları evdeki kişi sayısına otomatik ölçeklenir.</p>
-      <div id="weekGrid" class="week-grid"></div>
-    </div>
-  </section>
-
-  <section id="shopping" class="shopping-section section-shell">
-    <div class="section-heading"><div><span class="kicker">Akıllı alışveriş</span><h2>Bu hafta gerekenler</h2></div><div class="shopping-actions"><label class="switch"><input id="includeSides" type="checkbox" checked><span></span> Yan lezzetleri dahil et</label><button id="copyShopping" class="btn btn-outline">Listeyi kopyala</button></div></div>
-    <div class="shopping-summary"><div><span>Planlanan öğün</span><strong id="plannedCount">0 / 7</strong></div><div><span>Toplam kalem</span><strong id="shoppingCount">0</strong></div><div><span>Ölçek</span><strong id="shoppingScale">4 kişilik</strong></div><p>Yalnızca haftalık plandaki yemekler hesaplanır. Aynı malzemeler birleştirilir; g/kg ve ml/L dönüşümleri otomatik yapılır.</p></div>
-    <div id="shoppingList" class="shopping-list"></div>
-  </section>
+<header class="topbar"><a class="brand" href="#"><span class="brandmark">MP</span><span><b>Meal Planner</b><small>2.0</small></span></a><nav><button class="navbtn active" data-view="recipes">Tarifler</button><button class="navbtn" data-view="planner">Haftalık Plan <span id="planCount" class="badge">0</span></button><button class="navbtn" data-view="shopping">Alışveriş</button></nav><div class="actions"><button id="themeBtn" class="iconbtn" aria-label="Tema">☼</button><button id="favBtn" class="iconbtn" aria-label="Favoriler">♡</button></div></header>
+<main>
+<section class="hero"><div class="heroCopy"><span class="eyebrow">HAFTAYI LEZZETLE PLANLA</span><h1>Bugün ne pişirsem<br><em>derdi bitti.</em></h1><p>216 özenli tarif, gerçekçi porsiyonlar ve tek tıkla oluşan alışveriş listesi.</p><div class="heroActions"><button id="autoPlan" class="primary">Haftamı otomatik planla</button><button id="surprise" class="secondary">Bana bir tarif seç</button></div><div class="heroStats"><span><b>216</b> tarif</span><span><b>13</b> kategori</span><span><b>15–50 dk</b> pratik</span></div></div><img src="assets/photos/etli-nohut.webp" alt="Etli nohut, pilav ve cacık" width="768" height="512"></section>
+<section id="recipesView" class="view active"><div class="sectionHead"><div><span class="eyebrow">TARİF KÜTÜPHANESİ</span><h2>Bu hafta ne var?</h2></div><div class="search"><span>⌕</span><input id="search" type="search" placeholder="Tarif veya kategori ara…"></div></div><div class="quick"><button data-filter="all" class="chip active">Tümü</button><button data-filter="Türk Ev Yemekleri" class="chip">Ev yemekleri</button><button data-filter="30" class="chip">30 dakikada</button><button data-filter="Tavuk" class="chip">Tavuk</button><button data-filter="Sebze ve Bakliyat" class="chip">Hafif sofralar</button><button data-filter="Makarnalar" class="chip">Makarnalar</button></div><div class="resultsbar"><span id="resultText">216 tarif</span><select id="sort"><option value="name">Ada göre</option><option value="time">En hızlı</option><option value="protein">Proteini yüksek</option></select></div><div id="grid" class="grid"></div><button id="moreBtn" class="more">Daha fazla göster</button></section>
+<section id="plannerView" class="view"><div class="sectionHead"><div><span class="eyebrow">HAFTALIK PLAN</span><h2>Yedi günlük sofran</h2><p>Tarif kartındaki + düğmesiyle günleri doldur.</p></div><button id="clearPlan" class="secondary danger">Planı temizle</button></div><div id="week" class="week"></div><div class="plannerFooter"><div><b id="weekKcal">0 kcal</b><span>Haftalık kişi başı toplam</span></div><button data-view="shopping" class="primary goto">Alışveriş listesini oluştur</button></div></section>
+<section id="shoppingView" class="view"><div class="sectionHead"><div><span class="eyebrow">ALIŞVERİŞ LİSTESİ</span><h2>Eksiksiz, birleştirilmiş liste</h2><p>Yalnızca haftalık planındaki tariflerden hesaplanır.</p></div><div class="servings"><button data-house="2">2</button><button data-house="4" class="active">4 kişi</button><button data-house="6">6</button><button data-house="8">8</button></div></div><div id="shopping" class="shopping"></div><button id="copyList" class="primary">Listeyi kopyala</button></section>
 </main>
-
-<div id="mealModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden><div class="modal-backdrop" data-close-modal></div><article class="modal-card"><button class="modal-close" data-close-modal aria-label="Kapat">×</button><div id="modalContent"></div></article></div>
-<div id="dayPicker" class="modal small-modal" role="dialog" aria-modal="true" aria-labelledby="dayPickerTitle" hidden><div class="modal-backdrop" data-close-day></div><article class="modal-card"><button class="modal-close" data-close-day aria-label="Kapat">×</button><div class="day-picker-content"><span class="kicker">Haftalık plan</span><h2 id="dayPickerTitle">Hangi güne eklensin?</h2><div id="dayPickerButtons" class="day-picker-grid"></div></div></article></div>
-<div id="toast" class="toast" role="status" aria-live="polite"></div>
-<nav class="mobile-nav" aria-label="Mobil menü"><a href="#recipes"><span>⌕</span>Tarifler</a><a href="#planner"><span>▦</span>Plan</a><a href="#shopping"><span>✓</span>Liste</a><button id="mobileFavorites"><span>♡</span>Favori</button></nav>
-<footer><div class="brand"><span class="brand-mark">M</span><span><strong>Meal Planner</strong><small>Haftanı lezzetle planla</small></span></div><p>Besin değerleri planlama amaçlı yaklaşık değerlerdir; profesyonel beslenme veya tıbbi öneri değildir.</p><span>Meal Planner 2.0 • Onaylı görsel sürüm</span></footer>
-<script src="data/meals.js"></script><script src="app.js"></script>
-</body>
-</html>
+<div id="modal" class="modal" aria-hidden="true"><div class="modalCard"><button id="closeModal" class="modalClose">×</button><div id="modalBody"></div></div></div>
+<div id="toast" class="toast"></div>
+<script src="data/recipes.js"></script><script src="app.js"></script></body></html>

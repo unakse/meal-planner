@@ -1,20 +1,40 @@
-# Test Raporu — Onaylı Görsel Sürüm
+# Meal Planner 2.0 — Doğrulama Raporu
 
-## Otomatik doğrulamalar
+## Kapsam
 
-- `data/meals.json`: 216 tarif doğrulandı.
-- Büyük tarif görselleri: 216 dosya, her biri 1536×1024 WebP.
-- Kart görselleri: 216 dosya, her biri 768×512 WebP.
-- Büyük görseller: 216 benzersiz SHA-256 özeti.
-- Her tarifin hem kart hem detay dosya yolu fiziksel olarak doğrulandı.
-- `app.js`, `data/meals.js` ve `sw.js` Node sözdizimi kontrolünden geçti.
-- Eski `avif/800` ve `avif/1920` seçim yolları uygulama kodundan kaldırıldı.
-- Önizleme dosyası ile üretim `index.html` içeriği birebir aynı.
-- Hızlı HTML önizlemesinde onaylanan sekiz kaynak görselin baytları karşılık gelen gerçek tariflerde aynen korundu.
-- Service Worker önbelleği `meal-planner-approved-visuals-v1` olarak yenilendi.
+- Tarif sayısı: **216**
+- Benzersiz tarif kimliği: **216/216**
+- Benzersiz tarif yolu: **216/216**
+- Kategori sayısı: **13**
+- Görsel dosyası: **216/216**
+- Benzersiz SHA-256 görsel özeti: **216/216**
+- Eksik görsel yolu: **0**
 
-## Görsel eşleşme
+## Görseller
 
-Onaylı kaynak fotoğraflar şu gerçek tariflere taşındı: Klasik Burger, Penne Arrabbiata, Izgara Köfte, Sebzeli Pizza, Limonlu Tavuk, Izgara Tavuk Göğsü, Domates Çorbası ve Mercimek Çorbası.
+- Biçim: WebP
+- Boyut: 768 × 512 px (3:2)
+- Toplam görsel boyutu: yaklaşık 19,8 MB
+- Ortalama dosya boyutu: yaklaşık 94 KB
+- Görseller uygulamanın yerel `assets/photos/` klasöründedir.
+- Kartlarda `loading="lazy"` kullanılır.
+- Önizleme ve yayın sürümü aynı görsel dosyalarını kullanır.
 
-Kalan 208 tarifin kendine özgü yemek eşleşmesi korunmuş; kadraj 3:2 oranına, aydınlık editoryal tona ve yüksek kaliteli WebP çıktısına dönüştürülmüştür.
+## Kod ve veri
+
+- `app.js` JavaScript sözdizimi: başarılı
+- `data/recipes.js` JavaScript sözdizimi: başarılı
+- `data/recipes.json` JSON doğrulaması: başarılı
+- `manifest.json` JSON doğrulaması: başarılı
+- Python veri ve görsel işleme betikleri: derlenebilir
+- Tüm tarif miktarları pozitif
+- Hazırlama süresi aralığı: 15–50 dakika
+- Kalori aralığı: 265–730 kcal / kişi
+- Protein aralığı: 13,0–50,7 g / kişi
+
+## Dağıtım
+
+- `index.html` depo kökünde
+- `.github/workflows/pages.yml` mevcut
+- PWA manifesti ve Service Worker mevcut
+- GitHub Pages alt dizinlerinde çalışacak göreli yollar kullanılmıştır.
